@@ -5,7 +5,12 @@
 #include <QMessageBox>
 #include <QMap>
 #include <QPair>
+#include <QDir>
+#include <QCoreApplication>
 #include "adminkeydialog.h"
+#include <QDebug>
+#include "adminpage.h"
+
 
 QMap<QString, QPair<QString, QString>> users;
 
@@ -19,7 +24,8 @@ LoginForm::LoginForm(QWidget *parent)
 
 }
 void LoginForm::loadUsers() {
-    QFile file("users.txt");
+    QString filePath = QCoreApplication::applicationDirPath() + "/../users.txt";
+    QFile file(filePath);
     if (!file.open(QIODevice::ReadOnly | QIODevice::Text)) {
         QMessageBox::warning(this, "Error", "Cannot open users file!");
         return;
@@ -50,12 +56,11 @@ void LoginForm::on_pushButton_login_clicked()
 {
     QString username = ui->lineEdit_user->text().trimmed();
     QString password = ui->lineEdit_pass->text();
-
     if (username.isEmpty() || password.isEmpty()) {
         QMessageBox::warning(this, "Error", "Please enter both username and password!");
         return;
     }
-
+    loadUsers();
     if (!users.contains(username)) {
         QMessageBox::warning(this, "Login Failed", "User not found!");
         return;
@@ -63,17 +68,17 @@ void LoginForm::on_pushButton_login_clicked()
 
     QString storedPass = users[username].first;
     QString role = users[username].second;
-
     if (storedPass == password) {
         QMessageBox::information(this, "Login Success", "Welcome, " + role + "!");
-        // TODO: open the corresponding dashboard window here (Admin, Doctor, etc.)
-        this->close();
+        if (role == "admin") {
+            AdminPage *adminPage = new AdminPage();
+            adminPage->show();
+            this->close();
+        }
     } else {
         QMessageBox::warning(this, "Login Failed", "Incorrect password!");
     }
-
 }
-
 
 void LoginForm::on_pushButton_signup_clicked()
 {
@@ -106,7 +111,11 @@ void LoginForm::on_pushButton_signup_clicked()
 
     users[username] = qMakePair(password, role);
 
-    QFile file("users.txt");
+    QString filePath = QCoreApplication::applicationDirPath() + "/../users.txt";
+    qDebug() << "Saving users to:" << filePath;
+
+    QFile file(filePath);
+
     if (!file.open(QIODevice::Append | QIODevice::Text)) {
         QMessageBox::warning(this, "Error", "Cannot open users file for writing!");
         return;
@@ -118,4 +127,3 @@ void LoginForm::on_pushButton_signup_clicked()
 
     QMessageBox::information(this, "Signup Successful", "Account created successfully!");
 }
-
