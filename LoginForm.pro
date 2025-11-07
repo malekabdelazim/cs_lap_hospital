@@ -11,17 +11,23 @@ CONFIG += c++17
 SOURCES += \
     adminkeydialog.cpp \
     adminpage.cpp \
+    appointmentpage.cpp \
+    doctorpage.cpp \
     main.cpp \
     loginform.cpp
 
 HEADERS += \
     adminkeydialog.h \
     adminpage.h \
+    appointmentpage.h \
+    doctorpage.h \
     loginform.h
 
 FORMS += \
     adminkeydialog.ui \
     adminpage.ui \
+    appointmentpage.ui \
+    doctorpage.ui \
     loginform.ui
 
 # Default rules for deployment.
