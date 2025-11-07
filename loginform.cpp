@@ -24,8 +24,8 @@ LoginForm::LoginForm(QWidget *parent)
 
 }
 void LoginForm::loadUsers() {
-    QString filePath = QCoreApplication::applicationDirPath() + "/../users.txt";
-    QFile file(filePath);
+    QString filepath = QCoreApplication::applicationDirPath() + "/data/users.txt";
+    QFile file(filepath);
     if (!file.open(QIODevice::ReadOnly | QIODevice::Text)) {
         QMessageBox::warning(this, "Error", "Cannot open users file!");
         return;
@@ -111,8 +111,8 @@ void LoginForm::on_pushButton_signup_clicked()
 
     users[username] = qMakePair(password, role);
 
-    QString filePath = QCoreApplication::applicationDirPath() + "/../users.txt";
-    qDebug() << "Saving users to:" << filePath;
+    QString filePath = QCoreApplication::applicationDirPath() + "/data/users.txt";
+
 
     QFile file(filePath);
 

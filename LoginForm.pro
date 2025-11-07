@@ -14,26 +14,28 @@ SOURCES += \
     appointmentpage.cpp \
     doctorpage.cpp \
     main.cpp \
-    loginform.cpp
+    loginform.cpp \
+    receptionistpage.cpp
 
 HEADERS += \
     adminkeydialog.h \
     adminpage.h \
     appointmentpage.h \
     doctorpage.h \
-    loginform.h
+    loginform.h \
+    receptionistpage.h
 
 FORMS += \
     adminkeydialog.ui \
     adminpage.ui \
     appointmentpage.ui \
     doctorpage.ui \
-    loginform.ui
+    loginform.ui \
+    receptionistpage.ui
 
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin
 else: unix:!android: target.path = /opt/$${TARGET}/bin
 !isEmpty(target.path): INSTALLS += target
 
-DISTFILES += \
-    users.txt
+DISTFILES += data/users.txt

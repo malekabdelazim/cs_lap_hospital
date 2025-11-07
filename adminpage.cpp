@@ -21,15 +21,13 @@ AdminPage::AdminPage(QWidget *parent)
 }
 void AdminPage::loadUsers()
 {
-    QString filePath = QCoreApplication::applicationDirPath() + "/../users.txt";
+    QString filePath = QCoreApplication::applicationDirPath() + "/data/users.txt";
     QFile file(filePath);
 
     if (!file.exists()) {
         file.open(QIODevice::WriteOnly);
         file.close();
     }
-
-    qDebug() << "Using users.txt at:" << QFileInfo(filePath).absoluteFilePath();
 
 
     if (!file.open(QIODevice::ReadOnly | QIODevice::Text)) {
@@ -40,7 +38,7 @@ void AdminPage::loadUsers()
     QTextStream in(&file);
     int row = 0;
 
-    ui->Admin_tableWidget->setRowCount(0); // clear table
+    ui->Admin_tableWidget->setRowCount(0);
 
     while (!in.atEnd()) {
         QString line = in.readLine();
@@ -48,9 +46,9 @@ void AdminPage::loadUsers()
 
         if (parts.size() >= 3) {
             ui->Admin_tableWidget->insertRow(row);
-            ui->Admin_tableWidget->setItem(row, 0, new QTableWidgetItem(parts[0])); // username
-            ui->Admin_tableWidget->setItem(row, 1, new QTableWidgetItem(parts[1])); // password
-            ui->Admin_tableWidget->setItem(row, 2, new QTableWidgetItem(parts[2])); // role
+            ui->Admin_tableWidget->setItem(row, 0, new QTableWidgetItem(parts[0]));
+            ui->Admin_tableWidget->setItem(row, 1, new QTableWidgetItem(parts[1]));
+            ui->Admin_tableWidget->setItem(row, 2, new QTableWidgetItem(parts[2]));
             row++;
         }
     }
