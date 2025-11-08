@@ -15,6 +15,15 @@ public:
     explicit Appointmentpage(QWidget *parent = nullptr);
     ~Appointmentpage();
 
+private slots:
+    void on_pushButton_add_clicked();
+
+    void on_pushButton_edit_clicked();
+
+    void on_pushButton_delete_clicked();
+
+    void on_pushButton_clear_clicked();
+
 private:
     Ui::Appointmentpage *ui;
 };
