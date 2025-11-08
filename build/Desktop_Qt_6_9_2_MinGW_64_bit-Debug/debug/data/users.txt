@@ -1,0 +1,3 @@
+malek,malek123,admin
+malek22,malek123,doctor
+malek4,12345678,doctor

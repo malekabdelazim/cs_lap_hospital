@@ -1,0 +1,13 @@
+debug/adminkeydialog.o
+debug/adminpage.o
+debug/appointmentpage.o
+debug/doctorpage.o
+debug/main.o
+debug/loginform.o
+debug/receptionistpage.o
+debug/moc_adminkeydialog.o
+debug/moc_adminpage.o
+debug/moc_appointmentpage.o
+debug/moc_doctorpage.o
+debug/moc_loginform.o
+debug/moc_receptionistpage.o
