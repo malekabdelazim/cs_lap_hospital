@@ -12,7 +12,6 @@
 #include <QtCore/QVariant>
 #include <QtGui/QAction>
 #include <QtWidgets/QApplication>
-#include <QtWidgets/QComboBox>
 #include <QtWidgets/QLabel>
 #include <QtWidgets/QLineEdit>
 #include <QtWidgets/QMainWindow>
@@ -34,9 +33,6 @@ public:
     QLineEdit *lineEdit_user;
     QLineEdit *lineEdit_pass;
     QPushButton *pushButton_login;
-    QPushButton *pushButton_signup;
-    QComboBox *comboBox_role;
-    QLabel *label_4;
     QMenuBar *menubar;
     QMenu *menuHospital_Management_System;
     QStatusBar *statusbar;
@@ -66,19 +62,7 @@ public:
         lineEdit_pass->setEchoMode(QLineEdit::EchoMode::Password);
         pushButton_login = new QPushButton(centralwidget);
         pushButton_login->setObjectName("pushButton_login");
-        pushButton_login->setGeometry(QRect(250, 380, 90, 29));
-        pushButton_signup = new QPushButton(centralwidget);
-        pushButton_signup->setObjectName("pushButton_signup");
-        pushButton_signup->setGeometry(QRect(390, 380, 90, 29));
-        comboBox_role = new QComboBox(centralwidget);
-        comboBox_role->addItem(QString());
-        comboBox_role->addItem(QString());
-        comboBox_role->addItem(QString());
-        comboBox_role->setObjectName("comboBox_role");
-        comboBox_role->setGeometry(QRect(330, 330, 111, 28));
-        label_4 = new QLabel(centralwidget);
-        label_4->setObjectName("label_4");
-        label_4->setGeometry(QRect(210, 340, 81, 20));
+        pushButton_login->setGeometry(QRect(340, 350, 90, 29));
         LoginForm->setCentralWidget(centralwidget);
         menubar = new QMenuBar(LoginForm);
         menubar->setObjectName("menubar");
@@ -104,12 +88,6 @@ public:
         label_2->setText(QCoreApplication::translate("LoginForm", "Username:", nullptr));
         label_3->setText(QCoreApplication::translate("LoginForm", "Password:", nullptr));
         pushButton_login->setText(QCoreApplication::translate("LoginForm", "Login", nullptr));
-        pushButton_signup->setText(QCoreApplication::translate("LoginForm", "Signup", nullptr));
-        comboBox_role->setItemText(0, QCoreApplication::translate("LoginForm", "admin", nullptr));
-        comboBox_role->setItemText(1, QCoreApplication::translate("LoginForm", "receptionist", nullptr));
-        comboBox_role->setItemText(2, QCoreApplication::translate("LoginForm", "doctor", nullptr));
-
-        label_4->setText(QCoreApplication::translate("LoginForm", "Select Role:", nullptr));
         menuHospital_Management_System->setTitle(QCoreApplication::translate("LoginForm", "Hospital Management System", nullptr));
     } // retranslateUi
 

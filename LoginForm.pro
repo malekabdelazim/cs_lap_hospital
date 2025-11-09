@@ -1,4 +1,5 @@
-QT       += core gui
+QT       += core gui \
+    quick
 
 greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
 
@@ -9,24 +10,31 @@ CONFIG += c++17
 #DEFINES += QT_DISABLE_DEPRECATED_BEFORE=0x060000    # disables all the APIs deprecated before Qt 6.0.0
 
 SOURCES += \
-    adminkeydialog.cpp \
+    adminclass.cpp \
     adminpage.cpp \
     appointmentpage.cpp \
+    doctorclass.cpp \
     doctorpage.cpp \
+    hospitalsystem.cpp \
     main.cpp \
     loginform.cpp \
-    receptionistpage.cpp
+    receptionistclass.cpp \
+    receptionistpage.cpp \
+    userclass.cpp
 
 HEADERS += \
-    adminkeydialog.h \
+    adminclass.h \
     adminpage.h \
     appointmentpage.h \
+    doctorclass.h \
     doctorpage.h \
+    hospitalsystem.h \
     loginform.h \
-    receptionistpage.h
+    receptionistclass.h \
+    receptionistpage.h \
+    userclass.h
 
 FORMS += \
-    adminkeydialog.ui \
     adminpage.ui \
     appointmentpage.ui \
     doctorpage.ui \

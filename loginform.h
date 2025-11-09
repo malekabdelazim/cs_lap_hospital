@@ -28,11 +28,8 @@ public:
 private slots:
     void on_pushButton_login_clicked();
 
-    void on_pushButton_signup_clicked();
 
 private:
     Ui::LoginForm *ui;
-    void loadUsers();
-    QMap<QString, QPair<QString, QString>> users;
 };
 #endif // LOGINFORM_H

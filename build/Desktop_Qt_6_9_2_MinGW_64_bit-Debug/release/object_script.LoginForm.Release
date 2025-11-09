@@ -1,11 +1,14 @@
-release/adminkeydialog.o
+release/adminclass.o
 release/adminpage.o
 release/appointmentpage.o
+release/doctorclass.o
 release/doctorpage.o
+release/hospitalsystem.o
 release/main.o
 release/loginform.o
+release/receptionistclass.o
 release/receptionistpage.o
-release/moc_adminkeydialog.o
+release/userclass.o
 release/moc_adminpage.o
 release/moc_appointmentpage.o
 release/moc_doctorpage.o

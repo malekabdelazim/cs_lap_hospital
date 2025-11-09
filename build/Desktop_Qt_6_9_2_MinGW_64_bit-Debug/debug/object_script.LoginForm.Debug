@@ -1,11 +1,14 @@
-debug/adminkeydialog.o
+debug/adminclass.o
 debug/adminpage.o
 debug/appointmentpage.o
+debug/doctorclass.o
 debug/doctorpage.o
+debug/hospitalsystem.o
 debug/main.o
 debug/loginform.o
+debug/receptionistclass.o
 debug/receptionistpage.o
-debug/moc_adminkeydialog.o
+debug/userclass.o
 debug/moc_adminpage.o
 debug/moc_appointmentpage.o
 debug/moc_doctorpage.o
