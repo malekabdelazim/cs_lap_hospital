@@ -50,4 +50,3 @@ void LoginForm::on_pushButton_login_clicked()
     user->showDashboard();
     this->close();
 }
-
