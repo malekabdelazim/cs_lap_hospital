@@ -10,6 +10,10 @@
 #include "adminkeydialog.h"
 #include <QDebug>
 #include "adminpage.h"
+#include "doctorpage.h"
+#include "receptionistpage.h"
+
+
 
 
 QMap<QString, QPair<QString, QString>> users;
@@ -56,11 +60,14 @@ void LoginForm::on_pushButton_login_clicked()
 {
     QString username = ui->lineEdit_user->text().trimmed();
     QString password = ui->lineEdit_pass->text();
+
     if (username.isEmpty() || password.isEmpty()) {
         QMessageBox::warning(this, "Error", "Please enter both username and password!");
         return;
     }
+
     loadUsers();
+
     if (!users.contains(username)) {
         QMessageBox::warning(this, "Login Failed", "User not found!");
         return;
@@ -68,17 +75,34 @@ void LoginForm::on_pushButton_login_clicked()
 
     QString storedPass = users[username].first;
     QString role = users[username].second;
+
     if (storedPass == password) {
         QMessageBox::information(this, "Login Success", "Welcome, " + role + "!");
+
         if (role == "admin") {
             AdminPage *adminPage = new AdminPage();
             adminPage->show();
-            this->close();
+            this->hide();
         }
+        if (role == "doctor") {
+            DoctorPage *doctorPage = new DoctorPage(username, this);
+            doctorPage->show();
+            this->hide();
+        }
+        else if (role == "receptionist") {
+            receptionistpage *receptionPage = new receptionistpage();
+            receptionPage->show();
+            this->hide();
+        }
+        else {
+            QMessageBox::warning(this, "Error", "Unknown role: " + role);
+        }
+
     } else {
         QMessageBox::warning(this, "Login Failed", "Incorrect password!");
     }
 }
+
 
 void LoginForm::on_pushButton_signup_clicked()
 {

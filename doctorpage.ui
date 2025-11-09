@@ -6,108 +6,77 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>680</width>
-    <height>494</height>
+    <width>490</width>
+    <height>379</height>
    </rect>
   </property>
   <property name="windowTitle">
    <string>Dialog</string>
   </property>
-  <widget class="QPushButton" name="pushButton_dashboard">
-   <property name="geometry">
-    <rect>
-     <x>270</x>
-     <y>40</y>
-     <width>151</width>
-     <height>41</height>
-    </rect>
-   </property>
-   <property name="text">
-    <string>Dashboard</string>
-   </property>
-  </widget>
-  <widget class="QPushButton" name="pushButton_appointments">
-   <property name="geometry">
-    <rect>
-     <x>270</x>
-     <y>80</y>
-     <width>151</width>
-     <height>41</height>
-    </rect>
-   </property>
-   <property name="text">
-    <string>View Appointments</string>
-   </property>
-  </widget>
   <widget class="QPushButton" name="pushButton_precords">
    <property name="geometry">
     <rect>
-     <x>269</x>
-     <y>120</y>
-     <width>151</width>
-     <height>41</height>
+     <x>90</x>
+     <y>70</y>
+     <width>131</width>
+     <height>91</height>
     </rect>
    </property>
    <property name="text">
-    <string>View Patient Records</string>
+    <string>Patient Records</string>
    </property>
   </widget>
-  <widget class="QPushButton" name="pushButton_medhistory">
+  <widget class="QPushButton" name="pushButton_billing">
    <property name="geometry">
     <rect>
-     <x>270</x>
-     <y>160</y>
-     <width>151</width>
-     <height>41</height>
+     <x>90</x>
+     <y>170</y>
+     <width>131</width>
+     <height>91</height>
     </rect>
    </property>
    <property name="text">
-    <string>Update Medical Hisotry</string>
+    <string>Billing</string>
    </property>
   </widget>
-  <widget class="QPushButton" name="pushButton_dreport">
+  <widget class="QPushButton" name="pushButton_appointment">
    <property name="geometry">
     <rect>
-     <x>270</x>
-     <y>200</y>
-     <width>151</width>
-     <height>41</height>
+     <x>279</x>
+     <y>170</y>
+     <width>131</width>
+     <height>91</height>
     </rect>
    </property>
    <property name="text">
-    <string>Generate Report</string>
+    <string>Appointment</string>
    </property>
   </widget>
-  <widget class="QLabel" name="label">
+  <widget class="QPushButton" name="pushButton_logout">
    <property name="geometry">
     <rect>
-     <x>300</x>
+     <x>280</x>
+     <y>70</y>
+     <width>131</width>
+     <height>91</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Logout</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_welcome">
+   <property name="geometry">
+    <rect>
+     <x>160</x>
      <y>10</y>
-     <width>91</width>
-     <height>16</height>
+     <width>171</width>
+     <height>31</height>
     </rect>
    </property>
    <property name="text">
-    <string>Hello Doctor!</string>
+    <string>Welcome Doctor, [username]</string>
    </property>
-  </widget>
-  <widget class="QStackedWidget" name="stackedWidget_doctor">
-   <property name="geometry">
-    <rect>
-     <x>9</x>
-     <y>260</y>
-     <width>661</width>
-     <height>221</height>
-    </rect>
-   </property>
-   <property name="currentIndex">
-    <number>3</number>
-   </property>
-   <widget class="QWidget" name="pageDashboard"/>
-   <widget class="QWidget" name="page_precords"/>
-   <widget class="QWidget" name="page_medhistory"/>
-   <widget class="QWidget" name="page_report"/>
-   <widget class="QWidget" name="page_appointments"/>
   </widget>
  </widget>
  <resources/>
