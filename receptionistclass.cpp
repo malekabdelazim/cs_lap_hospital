@@ -9,5 +9,6 @@ Receptionist::Receptionist(QString username, QString password)
 void Receptionist::showDashboard()
 {
     receptionistpage *page = new receptionistpage();
+    page->setValues(username);
     page->show();
 }

@@ -2,6 +2,7 @@
 #define RECEPTIONISTPAGE_H
 
 #include <QDialog>
+#include <QString>
 
 namespace Ui {
 class receptionistpage;
@@ -13,6 +14,7 @@ class receptionistpage : public QDialog
 
 public:
     explicit receptionistpage(QWidget *parent = nullptr);
+   void setValues(const QString &username);
     ~receptionistpage();
 
 private:

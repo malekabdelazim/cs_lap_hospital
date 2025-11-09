@@ -2,11 +2,14 @@
 #include "ui_doctorpage.h"
 #include "appointmentpage.h"
 
-DoctorPage::DoctorPage(const QString &doctorName, QWidget *parent)
+DoctorPage::DoctorPage(QWidget *parent)
     : QDialog(parent)
     , ui(new Ui::DoctorPage)
 {
     ui->setupUi(this);
+}
+void DoctorPage::setValues(const QString &doctorName)
+{
     ui->label_welcome->setText("Welcome, Dr. " + doctorName);
 }
 

@@ -9,5 +9,6 @@ Doctor::Doctor(QString username, QString password)
 void Doctor::showDashboard()
 {
     DoctorPage *page = new DoctorPage();
+    page->setValues(username);
     page->show();
 }

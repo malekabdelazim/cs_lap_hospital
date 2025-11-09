@@ -2,6 +2,7 @@
 #define ADMINPAGE_H
 
 #include <QWidget>
+#include <QString>
 
 namespace Ui {
 class AdminPage;
@@ -15,9 +16,10 @@ public:
     explicit AdminPage(QWidget *parent = nullptr);
     ~AdminPage();
 
+
 private:
     Ui::AdminPage *ui;
-    void loadUsers();
+
 
 };
 

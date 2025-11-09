@@ -17,43 +17,7 @@ AdminPage::AdminPage(QWidget *parent)
     ui->Admin_tableWidget->setColumnCount(3);
     QStringList headers = {"Username", "Password", "Role"};
     ui->Admin_tableWidget->setHorizontalHeaderLabels(headers);
-    loadUsers();
-}
-void AdminPage::loadUsers()
-{
-    QString filePath = QCoreApplication::applicationDirPath() + "/data/users.txt";
-    QFile file(filePath);
 
-    if (!file.exists()) {
-        file.open(QIODevice::WriteOnly);
-        file.close();
-    }
-
-
-    if (!file.open(QIODevice::ReadOnly | QIODevice::Text)) {
-        QMessageBox::warning(this, "Error", "Could not open users.txt");
-        return;
-    }
-
-    QTextStream in(&file);
-    int row = 0;
-
-    ui->Admin_tableWidget->setRowCount(0);
-
-    while (!in.atEnd()) {
-        QString line = in.readLine();
-        QStringList parts = line.split(",");
-
-        if (parts.size() >= 3) {
-            ui->Admin_tableWidget->insertRow(row);
-            ui->Admin_tableWidget->setItem(row, 0, new QTableWidgetItem(parts[0]));
-            ui->Admin_tableWidget->setItem(row, 1, new QTableWidgetItem(parts[1]));
-            ui->Admin_tableWidget->setItem(row, 2, new QTableWidgetItem(parts[2]));
-            row++;
-        }
-    }
-
-    file.close();
 }
 
 

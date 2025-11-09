@@ -8,6 +8,11 @@ receptionistpage::receptionistpage(QWidget *parent)
     ui->setupUi(this);
 }
 
+void receptionistpage::setValues(const QString &username)
+{
+    ui->label_rw->setText("Welcome, " + username);
+}
+
 receptionistpage::~receptionistpage()
 {
     delete ui;

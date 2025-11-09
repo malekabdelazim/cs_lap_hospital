@@ -46,23 +46,23 @@ public:
         centralwidget->setObjectName("centralwidget");
         label = new QLabel(centralwidget);
         label->setObjectName("label");
-        label->setGeometry(QRect(190, 150, 401, 20));
+        label->setGeometry(QRect(260, 110, 251, 20));
         label_2 = new QLabel(centralwidget);
         label_2->setObjectName("label_2");
-        label_2->setGeometry(QRect(220, 230, 71, 20));
+        label_2->setGeometry(QRect(260, 170, 71, 20));
         label_3 = new QLabel(centralwidget);
         label_3->setObjectName("label_3");
-        label_3->setGeometry(QRect(220, 280, 63, 20));
+        label_3->setGeometry(QRect(260, 220, 63, 20));
         lineEdit_user = new QLineEdit(centralwidget);
         lineEdit_user->setObjectName("lineEdit_user");
-        lineEdit_user->setGeometry(QRect(330, 230, 113, 28));
+        lineEdit_user->setGeometry(QRect(370, 170, 113, 28));
         lineEdit_pass = new QLineEdit(centralwidget);
         lineEdit_pass->setObjectName("lineEdit_pass");
-        lineEdit_pass->setGeometry(QRect(330, 280, 113, 28));
+        lineEdit_pass->setGeometry(QRect(370, 220, 113, 28));
         lineEdit_pass->setEchoMode(QLineEdit::EchoMode::Password);
         pushButton_login = new QPushButton(centralwidget);
         pushButton_login->setObjectName("pushButton_login");
-        pushButton_login->setGeometry(QRect(340, 350, 90, 29));
+        pushButton_login->setGeometry(QRect(380, 290, 90, 29));
         LoginForm->setCentralWidget(centralwidget);
         menubar = new QMenuBar(LoginForm);
         menubar->setObjectName("menubar");
@@ -84,7 +84,7 @@ public:
     void retranslateUi(QMainWindow *LoginForm)
     {
         LoginForm->setWindowTitle(QCoreApplication::translate("LoginForm", "LoginForm", nullptr));
-        label->setText(QCoreApplication::translate("LoginForm", "Please enter username and password or create a new user.", nullptr));
+        label->setText(QCoreApplication::translate("LoginForm", "Please enter username and password.", nullptr));
         label_2->setText(QCoreApplication::translate("LoginForm", "Username:", nullptr));
         label_3->setText(QCoreApplication::translate("LoginForm", "Password:", nullptr));
         pushButton_login->setText(QCoreApplication::translate("LoginForm", "Login", nullptr));
