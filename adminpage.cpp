@@ -1,27 +1,114 @@
 #include "adminpage.h"
 #include "ui_adminpage.h"
-#include <QFile>
-#include <QDir>
-#include <QTextStream>
+#include "hospitalsystem.h"
 #include <QTableWidgetItem>
 #include <QMessageBox>
 #include <QHeaderView>
-#include <QDebug>
 
+
+extern HospitalSystem hs;
 
 AdminPage::AdminPage(QWidget *parent)
     : QWidget(parent)
     , ui(new Ui::AdminPage)
 {
     ui->setupUi(this);
+
+
     ui->Admin_tableWidget->setColumnCount(3);
     QStringList headers = {"Username", "Password", "Role"};
     ui->Admin_tableWidget->setHorizontalHeaderLabels(headers);
 
-}
 
+    displayUsers();
+}
 
 AdminPage::~AdminPage()
 {
     delete ui;
+}
+
+void AdminPage::setValues(const QString &username)
+{
+    ui->LabelTitle->setText("Admin: " + username);
+}
+
+
+void AdminPage::displayUsers()
+{
+    const auto& usersMap = hs.getUsers();
+
+    ui->Admin_tableWidget->setSortingEnabled(false);
+    ui->Admin_tableWidget->setRowCount(0);
+
+    int row = 0;
+    for (auto it = usersMap.constBegin(); it != usersMap.constEnd(); ++it) {
+        ui->Admin_tableWidget->insertRow(row);
+
+
+        ui->Admin_tableWidget->setItem(row, 0, new QTableWidgetItem(it.key()));
+
+
+        QTableWidgetItem *passItem = new QTableWidgetItem(it.value().first);
+        passItem->setFlags(passItem->flags() & ~Qt::ItemIsEditable);
+        ui->Admin_tableWidget->setItem(row, 1, passItem);
+
+
+        QTableWidgetItem *roleItem = new QTableWidgetItem(it.value().second);
+        roleItem->setFlags(roleItem->flags() & ~Qt::ItemIsEditable);
+        ui->Admin_tableWidget->setItem(row, 2, roleItem);
+
+        row++;
+    }
+
+    ui->Admin_tableWidget->resizeColumnsToContents();
+    ui->Admin_tableWidget->setSortingEnabled(true);
+}
+
+
+
+
+void AdminPage::on_pushButton_adu_clicked()
+{
+    QString username = ui->lineEdit_user->text().trimmed();
+    QString password = ui->lineEdit_pass->text().trimmed();
+    QString role = ui->comboBox_role->currentText();
+    QString errorMsg;
+
+    if (hs.addUser(username, password, role, errorMsg)) {
+
+
+        ui->label_status->setText("Success: User '" + username + "' added.");
+        displayUsers();
+        ui->lineEdit_user->clear();
+        ui->lineEdit_pass->clear();
+
+    } else {
+
+        ui->label_status->setText("Error: " + errorMsg);
+    }
+}
+
+void AdminPage::on_pushButton_du_clicked()
+{
+    int currentRow = ui->Admin_tableWidget->currentRow();
+    if (currentRow < 0) {
+        ui->label_status->setText("Error: Please select a user to remove.");
+        return;
+    }
+
+    QString username = ui->Admin_tableWidget->item(currentRow, 0)->text();
+
+    QString currentAdmin = ui->LabelTitle->text().split(" ").last();
+    if (username == currentAdmin) {
+        ui->label_status->setText("Error: Cannot remove the currently logged-in admin.");
+        return;
+    }
+
+    if (hs.removeUser(username)) {
+        ui->label_status->setText("Success: User '" + username + "' removed.");
+        displayUsers();
+    } else {
+        ui->label_status->setText("Error: Could not remove user.");
+    }
 }

@@ -9,5 +9,6 @@ Admin::Admin(QString username, QString password)
 void Admin::showDashboard()
 {
     AdminPage *page = new AdminPage();
+    page->setValues(username);
     page->show();
 }

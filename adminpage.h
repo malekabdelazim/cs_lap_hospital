@@ -17,10 +17,19 @@ public:
     ~AdminPage();
 
 
+    void setValues(const QString &username);
+
+private slots:
+
+    void on_pushButton_adu_clicked();
+
+    void on_pushButton_du_clicked();
+
+
 private:
     Ui::AdminPage *ui;
 
-
+    void displayUsers();
 };
 
 #endif // ADMINPAGE_H

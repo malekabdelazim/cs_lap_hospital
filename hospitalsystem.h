@@ -10,11 +10,17 @@ class HospitalSystem
 {
 public:
     HospitalSystem();
-    User* login(const QString& username, const QString& password);
+
     void loadUsers();
+    User* login(const QString& username, const QString& password);
+    const QMap<QString, QPair<QString, QString>>& getUsers() const;
+    bool addUser(const QString &username, const QString &password, const QString &role, QString &errorMsg);
+    bool removeUser(const QString &username);
 
 private:
-    QMap<QString, QPair<QString, QString>> userData;
+    QMap<QString, QPair<QString, QString>> m_userData;
+    void saveUsers();
+    bool validatePassword(const QString &password);
 };
 
 #endif // HOSPITALSYSTEM_H
