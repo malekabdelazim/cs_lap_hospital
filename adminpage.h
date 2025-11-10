@@ -2,6 +2,8 @@
 #define ADMINPAGE_H
 
 #include <QWidget>
+#include <QMap>
+#include <QPair>
 
 namespace Ui {
 class AdminPage;
@@ -15,10 +17,20 @@ public:
     explicit AdminPage(QWidget *parent = nullptr);
     ~AdminPage();
 
+private slots:
+    void onAddUser();
+    void onDeleteUser();
+    void onRefresh();
+    void onBillingReport();
+
 private:
     Ui::AdminPage *ui;
-    void loadUsers();
+    QMap<QString, QPair<QString, QString>> users;
 
+    void loadUsers();
+    void saveUsers();
+    void populateTable();
+    QString usersFilePath();
 };
 
 #endif // ADMINPAGE_H
