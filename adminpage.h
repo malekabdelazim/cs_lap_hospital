@@ -26,6 +26,10 @@ private slots:
     void on_pushButton_du_clicked();
 
 
+    void on_pushButton_precords_clicked();
+
+    void on_pushButton_billing_clicked();
+
 private:
     Ui::AdminPage *ui;
 

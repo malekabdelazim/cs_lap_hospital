@@ -1,6 +1,8 @@
 #include "adminpage.h"
 #include "ui_adminpage.h"
 #include "hospitalsystem.h"
+#include "patientrecords.h"
+#include "billingpage.h"
 #include <QTableWidgetItem>
 #include <QMessageBox>
 #include <QHeaderView>
@@ -112,3 +114,18 @@ void AdminPage::on_pushButton_du_clicked()
         ui->label_status->setText("Error: Could not remove user.");
     }
 }
+
+void AdminPage::on_pushButton_precords_clicked()
+{
+    patientrecords *records = new patientrecords(this);
+    records->show();
+    this->hide();
+}
+
+
+void AdminPage::on_pushButton_billing_clicked()
+{
+    billingpage *billPage = new billingpage(this, "admin");
+    billPage->show();
+}
+

@@ -1,5 +1,6 @@
 #include "appointmentpage.h"
 #include "ui_appointmentpage.h"
+#include "patientrecords.h"
 
 Appointmentpage::Appointmentpage(QWidget *parent)
     : QDialog(parent)
@@ -15,7 +16,8 @@ Appointmentpage::~Appointmentpage()
 
 void Appointmentpage::on_pushButton_add_clicked()
 {
-
+    patientrecords *pRecords = new patientrecords(this, "doctor");
+    pRecords->show();
 }
 
 

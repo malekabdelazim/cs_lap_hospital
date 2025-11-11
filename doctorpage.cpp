@@ -1,6 +1,8 @@
 #include "doctorpage.h"
 #include "ui_doctorpage.h"
 #include "appointmentpage.h"
+#include "patientrecords.h"
+#include "billingpage.h"
 
 DoctorPage::DoctorPage(QWidget *parent)
     : QDialog(parent)
@@ -22,9 +24,9 @@ DoctorPage::~DoctorPage()
 
 void DoctorPage::on_pushButton_precords_clicked()
 {
-
+    patientrecords *recordsPage = new patientrecords(this);
+    recordsPage->show();
 }
-
 
 void DoctorPage::on_pushButton_appointment_clicked()
 {
@@ -35,8 +37,10 @@ void DoctorPage::on_pushButton_appointment_clicked()
 
 void DoctorPage::on_pushButton_billing_clicked()
 {
-
+    billingpage *billPage = new billingpage(this);
+    billPage->show();
 }
+
 
 
 void DoctorPage::on_pushButton_logout_clicked()

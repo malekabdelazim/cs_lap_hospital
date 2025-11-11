@@ -13,11 +13,13 @@ SOURCES += \
     adminclass.cpp \
     adminpage.cpp \
     appointmentpage.cpp \
+    billingpage.cpp \
     doctorclass.cpp \
     doctorpage.cpp \
     hospitalsystem.cpp \
     main.cpp \
     loginform.cpp \
+    patientrecords.cpp \
     receptionistclass.cpp \
     receptionistpage.cpp \
     userclass.cpp
@@ -26,10 +28,12 @@ HEADERS += \
     adminclass.h \
     adminpage.h \
     appointmentpage.h \
+    billingpage.h \
     doctorclass.h \
     doctorpage.h \
     hospitalsystem.h \
     loginform.h \
+    patientrecords.h \
     receptionistclass.h \
     receptionistpage.h \
     userclass.h
@@ -37,8 +41,10 @@ HEADERS += \
 FORMS += \
     adminpage.ui \
     appointmentpage.ui \
+    billingpage.ui \
     doctorpage.ui \
     loginform.ui \
+    patientrecords.ui \
     receptionistpage.ui
 
 # Default rules for deployment.
