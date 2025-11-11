@@ -24,7 +24,7 @@ DoctorPage::~DoctorPage()
 
 void DoctorPage::on_pushButton_precords_clicked()
 {
-    patientrecords *recordsPage = new patientrecords(this);
+    patientrecords *recordsPage = new patientrecords(nullptr, "doctor");
     recordsPage->show();
 }
 
@@ -34,10 +34,9 @@ void DoctorPage::on_pushButton_appointment_clicked()
     apptPage->show();
 }
 
-
 void DoctorPage::on_pushButton_billing_clicked()
 {
-    billingpage *billPage = new billingpage(this);
+    billingpage *billPage = new billingpage(nullptr, "doctor");
     billPage->show();
 }
 

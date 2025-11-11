@@ -13,7 +13,7 @@ class billingpage : public QWidget
     Q_OBJECT
 
 public:
-    explicit billingpage(QWidget *parent = nullptr, const QString &role = "admin");
+    explicit billingpage(QWidget *parent = nullptr, const QString &role = "");
     ~billingpage();
 
 private slots:

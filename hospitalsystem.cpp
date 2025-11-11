@@ -9,10 +9,7 @@
 #include <QDebug>
 
 
-HospitalSystem::HospitalSystem()
-{
-    loadUsers();
-}
+HospitalSystem::HospitalSystem() {}
 void HospitalSystem::loadUsers()
 {
     QString filepath = QDir(QCoreApplication::applicationDirPath()).filePath("data/users.txt");

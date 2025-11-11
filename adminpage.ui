@@ -240,12 +240,12 @@
    </property>
    <item>
     <property name="text">
-     <string>Receptionist</string>
+     <string>receptionist</string>
     </property>
    </item>
    <item>
     <property name="text">
-     <string>Doctor</string>
+     <string>doctor</string>
     </property>
    </item>
   </widget>

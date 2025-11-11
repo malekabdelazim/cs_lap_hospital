@@ -6,7 +6,7 @@
 #include <QHeaderView>
 
 billingpage::billingpage(QWidget *parent, const QString &role)
-    : QWidget(parent),
+    : QWidget(nullptr),
     userRole(role)
 {
     setupUI();

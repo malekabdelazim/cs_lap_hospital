@@ -16,7 +16,7 @@ Appointmentpage::~Appointmentpage()
 
 void Appointmentpage::on_pushButton_add_clicked()
 {
-    patientrecords *pRecords = new patientrecords(this, "doctor");
+    patientrecords *pRecords = new patientrecords(nullptr, "doctor");
     pRecords->show();
 }
 

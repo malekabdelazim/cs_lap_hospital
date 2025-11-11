@@ -16,14 +16,66 @@
   <widget class="QLabel" name="label_rw">
    <property name="geometry">
     <rect>
-     <x>340</x>
-     <y>160</y>
+     <x>330</x>
+     <y>80</y>
      <width>141</width>
      <height>20</height>
     </rect>
    </property>
    <property name="text">
     <string>Welcome, [username]</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_logout">
+   <property name="geometry">
+    <rect>
+     <x>431</x>
+     <y>130</y>
+     <width>131</width>
+     <height>91</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Logout</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_precords">
+   <property name="geometry">
+    <rect>
+     <x>241</x>
+     <y>130</y>
+     <width>131</width>
+     <height>91</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Patient Records</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_billing">
+   <property name="geometry">
+    <rect>
+     <x>241</x>
+     <y>230</y>
+     <width>131</width>
+     <height>91</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Billing</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_appointment">
+   <property name="geometry">
+    <rect>
+     <x>430</x>
+     <y>230</y>
+     <width>131</width>
+     <height>91</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Appointment</string>
    </property>
   </widget>
  </widget>

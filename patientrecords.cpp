@@ -12,10 +12,10 @@
 #include <QCoreApplication>
 
 patientrecords::patientrecords(QWidget *parent, const QString &role)
-    : QWidget(parent),
+    : QWidget(nullptr),
     userRole(role)
 {
-    // Widgets
+
     tableWidget_patients = new QTableWidget(this);
     tableWidget_patients->setColumnCount(5);
     tableWidget_patients->setHorizontalHeaderLabels({"ID", "Name", "Age", "Doctor", "History"});

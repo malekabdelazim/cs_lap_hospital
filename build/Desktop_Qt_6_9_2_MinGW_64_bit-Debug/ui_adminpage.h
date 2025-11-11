@@ -138,8 +138,8 @@ public:
         label_3->setText(QCoreApplication::translate("AdminPage", "Password:", nullptr));
         label_status->setText(QCoreApplication::translate("AdminPage", "Status", nullptr));
         label->setText(QCoreApplication::translate("AdminPage", "Role:", nullptr));
-        comboBox_role->setItemText(0, QCoreApplication::translate("AdminPage", "Receptionist", nullptr));
-        comboBox_role->setItemText(1, QCoreApplication::translate("AdminPage", "Doctor", nullptr));
+        comboBox_role->setItemText(0, QCoreApplication::translate("AdminPage", "receptionist", nullptr));
+        comboBox_role->setItemText(1, QCoreApplication::translate("AdminPage", "doctor", nullptr));
 
     } // retranslateUi
 

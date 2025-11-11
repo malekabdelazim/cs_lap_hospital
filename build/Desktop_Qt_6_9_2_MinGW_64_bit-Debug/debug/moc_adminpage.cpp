@@ -41,7 +41,9 @@ template <> constexpr inline auto AdminPage::qt_create_metaobjectdata<qt_meta_ta
         "AdminPage",
         "on_pushButton_adu_clicked",
         "",
-        "on_pushButton_du_clicked"
+        "on_pushButton_du_clicked",
+        "on_pushButton_precords_clicked",
+        "on_pushButton_billing_clicked"
     };
 
     QtMocHelpers::UintData qt_methods {
@@ -49,6 +51,10 @@ template <> constexpr inline auto AdminPage::qt_create_metaobjectdata<qt_meta_ta
         QtMocHelpers::SlotData<void()>(1, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'on_pushButton_du_clicked'
         QtMocHelpers::SlotData<void()>(3, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_pushButton_precords_clicked'
+        QtMocHelpers::SlotData<void()>(4, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_pushButton_billing_clicked'
+        QtMocHelpers::SlotData<void()>(5, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -74,6 +80,8 @@ void AdminPage::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, v
         switch (_id) {
         case 0: _t->on_pushButton_adu_clicked(); break;
         case 1: _t->on_pushButton_du_clicked(); break;
+        case 2: _t->on_pushButton_precords_clicked(); break;
+        case 3: _t->on_pushButton_billing_clicked(); break;
         default: ;
         }
     }
@@ -99,14 +107,14 @@ int AdminPage::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 2)
+        if (_id < 4)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 2;
+        _id -= 4;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 2)
+        if (_id < 4)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 2;
+        _id -= 4;
     }
     return _id;
 }

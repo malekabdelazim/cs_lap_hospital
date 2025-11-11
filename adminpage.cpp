@@ -10,6 +10,7 @@
 
 extern HospitalSystem hs;
 
+
 AdminPage::AdminPage(QWidget *parent)
     : QWidget(parent)
     , ui(new Ui::AdminPage)
@@ -32,7 +33,7 @@ AdminPage::~AdminPage()
 
 void AdminPage::setValues(const QString &username)
 {
-    ui->LabelTitle->setText("Admin: " + username);
+    ui->label_wa->setText("Welcome,  " + username);
 }
 
 
@@ -117,15 +118,16 @@ void AdminPage::on_pushButton_du_clicked()
 
 void AdminPage::on_pushButton_precords_clicked()
 {
-    patientrecords *records = new patientrecords(this);
+    patientrecords *records = new patientrecords(nullptr, "admin");
     records->show();
     this->hide();
+
 }
 
 
 void AdminPage::on_pushButton_billing_clicked()
 {
-    billingpage *billPage = new billingpage(this, "admin");
+    billingpage *billPage = new billingpage(nullptr, "admin");
     billPage->show();
 }
 

@@ -17,7 +17,12 @@ public:
    void setValues(const QString &username);
     ~receptionistpage();
 
-private:
+   private slots:
+   void on_pushButton_precords_clicked();
+
+       void on_pushButton_billing_clicked();
+
+   private:
     Ui::receptionistpage *ui;
 };
 
