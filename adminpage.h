@@ -3,12 +3,13 @@
 
 #include <QWidget>
 #include <QString>
+#include <QDialog>
 
 namespace Ui {
 class AdminPage;
 }
 
-class AdminPage : public QWidget
+class AdminPage : public QDialog
 {
     Q_OBJECT
 
@@ -29,6 +30,8 @@ private slots:
     void on_pushButton_precords_clicked();
 
     void on_pushButton_billing_clicked();
+
+    void on_pushButton_appointment_clicked();
 
 private:
     Ui::AdminPage *ui;

@@ -1,12 +1,15 @@
 debug/adminclass.o
 debug/adminpage.o
+debug/appointmentmanager.o
 debug/appointmentpage.o
+debug/billingmanager.o
 debug/billingpage.o
 debug/doctorclass.o
 debug/doctorpage.o
 debug/hospitalsystem.o
 debug/main.o
 debug/loginform.o
+debug/patientmanager.o
 debug/patientrecords.o
 debug/receptionistclass.o
 debug/receptionistpage.o

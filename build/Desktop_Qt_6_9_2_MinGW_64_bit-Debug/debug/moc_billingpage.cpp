@@ -7,7 +7,6 @@
 *****************************************************************************/
 
 #include "../../../billingpage.h"
-#include <QtGui/qtextcursor.h>
 #include <QtCore/qmetatype.h>
 
 #include <QtCore/qtmochelpers.h>
@@ -40,22 +39,25 @@ template <> constexpr inline auto billingpage::qt_create_metaobjectdata<qt_meta_
     namespace QMC = QtMocConstants;
     QtMocHelpers::StringRefStorage qt_stringData {
         "billingpage",
-        "onGenerateBillClicked",
+        "on_pushButton_generateBill_clicked",
         "",
-        "onExportCSVClicked",
-        "onMarkPaidClicked",
-        "onBackClicked"
+        "on_pushButton_export_clicked",
+        "on_pushButton_refreshStats_clicked",
+        "on_pushButton_exportStats_clicked",
+        "on_pushButton_Back_clicked"
     };
 
     QtMocHelpers::UintData qt_methods {
-        // Slot 'onGenerateBillClicked'
+        // Slot 'on_pushButton_generateBill_clicked'
         QtMocHelpers::SlotData<void()>(1, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'onExportCSVClicked'
+        // Slot 'on_pushButton_export_clicked'
         QtMocHelpers::SlotData<void()>(3, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'onMarkPaidClicked'
+        // Slot 'on_pushButton_refreshStats_clicked'
         QtMocHelpers::SlotData<void()>(4, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'onBackClicked'
+        // Slot 'on_pushButton_exportStats_clicked'
         QtMocHelpers::SlotData<void()>(5, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_pushButton_Back_clicked'
+        QtMocHelpers::SlotData<void()>(6, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -65,7 +67,7 @@ template <> constexpr inline auto billingpage::qt_create_metaobjectdata<qt_meta_
             qt_methods, qt_properties, qt_enums);
 }
 Q_CONSTINIT const QMetaObject billingpage::staticMetaObject = { {
-    QMetaObject::SuperData::link<QWidget::staticMetaObject>(),
+    QMetaObject::SuperData::link<QDialog::staticMetaObject>(),
     qt_staticMetaObjectStaticContent<qt_meta_tag_ZN11billingpageE_t>.stringdata,
     qt_staticMetaObjectStaticContent<qt_meta_tag_ZN11billingpageE_t>.data,
     qt_static_metacall,
@@ -79,10 +81,11 @@ void billingpage::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id,
     auto *_t = static_cast<billingpage *>(_o);
     if (_c == QMetaObject::InvokeMetaMethod) {
         switch (_id) {
-        case 0: _t->onGenerateBillClicked(); break;
-        case 1: _t->onExportCSVClicked(); break;
-        case 2: _t->onMarkPaidClicked(); break;
-        case 3: _t->onBackClicked(); break;
+        case 0: _t->on_pushButton_generateBill_clicked(); break;
+        case 1: _t->on_pushButton_export_clicked(); break;
+        case 2: _t->on_pushButton_refreshStats_clicked(); break;
+        case 3: _t->on_pushButton_exportStats_clicked(); break;
+        case 4: _t->on_pushButton_Back_clicked(); break;
         default: ;
         }
     }
@@ -99,23 +102,23 @@ void *billingpage::qt_metacast(const char *_clname)
     if (!_clname) return nullptr;
     if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN11billingpageE_t>.strings))
         return static_cast<void*>(this);
-    return QWidget::qt_metacast(_clname);
+    return QDialog::qt_metacast(_clname);
 }
 
 int billingpage::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
 {
-    _id = QWidget::qt_metacall(_c, _id, _a);
+    _id = QDialog::qt_metacall(_c, _id, _a);
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 4)
+        if (_id < 5)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 4;
+        _id -= 5;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 4)
+        if (_id < 5)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 4;
+        _id -= 5;
     }
     return _id;
 }

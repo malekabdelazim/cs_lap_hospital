@@ -3,6 +3,7 @@
 #include "hospitalsystem.h"
 #include "patientrecords.h"
 #include "billingpage.h"
+#include "appointmentpage.h"
 #include <QTableWidgetItem>
 #include <QMessageBox>
 #include <QHeaderView>
@@ -12,7 +13,7 @@ extern HospitalSystem hs;
 
 
 AdminPage::AdminPage(QWidget *parent)
-    : QWidget(parent)
+    : QDialog(parent)
     , ui(new Ui::AdminPage)
 {
     ui->setupUi(this);
@@ -117,17 +118,24 @@ void AdminPage::on_pushButton_du_clicked()
 }
 
 void AdminPage::on_pushButton_precords_clicked()
-{
-    patientrecords *records = new patientrecords(nullptr, "admin");
+{ this->hide();
+    patientrecords *records = new patientrecords(this, "admin");
     records->show();
-    this->hide();
+
 
 }
 
 
 void AdminPage::on_pushButton_billing_clicked()
-{
-    billingpage *billPage = new billingpage(nullptr, "admin");
+{ this->hide();
+    billingpage *billPage = new billingpage(this, "admin");
     billPage->show();
+}
+
+
+void AdminPage::on_pushButton_appointment_clicked()
+{ this->hide();
+    Appointmentpage *appPage = new Appointmentpage(this, "admin");
+    appPage->show();
 }
 

@@ -1,12 +1,15 @@
 release/adminclass.o
 release/adminpage.o
+release/appointmentmanager.o
 release/appointmentpage.o
+release/billingmanager.o
 release/billingpage.o
 release/doctorclass.o
 release/doctorpage.o
 release/hospitalsystem.o
 release/main.o
 release/loginform.o
+release/patientmanager.o
 release/patientrecords.o
 release/receptionistclass.o
 release/receptionistpage.o

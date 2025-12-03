@@ -43,7 +43,8 @@ template <> constexpr inline auto AdminPage::qt_create_metaobjectdata<qt_meta_ta
         "",
         "on_pushButton_du_clicked",
         "on_pushButton_precords_clicked",
-        "on_pushButton_billing_clicked"
+        "on_pushButton_billing_clicked",
+        "on_pushButton_appointment_clicked"
     };
 
     QtMocHelpers::UintData qt_methods {
@@ -55,6 +56,8 @@ template <> constexpr inline auto AdminPage::qt_create_metaobjectdata<qt_meta_ta
         QtMocHelpers::SlotData<void()>(4, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'on_pushButton_billing_clicked'
         QtMocHelpers::SlotData<void()>(5, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_pushButton_appointment_clicked'
+        QtMocHelpers::SlotData<void()>(6, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -64,7 +67,7 @@ template <> constexpr inline auto AdminPage::qt_create_metaobjectdata<qt_meta_ta
             qt_methods, qt_properties, qt_enums);
 }
 Q_CONSTINIT const QMetaObject AdminPage::staticMetaObject = { {
-    QMetaObject::SuperData::link<QWidget::staticMetaObject>(),
+    QMetaObject::SuperData::link<QDialog::staticMetaObject>(),
     qt_staticMetaObjectStaticContent<qt_meta_tag_ZN9AdminPageE_t>.stringdata,
     qt_staticMetaObjectStaticContent<qt_meta_tag_ZN9AdminPageE_t>.data,
     qt_static_metacall,
@@ -82,6 +85,7 @@ void AdminPage::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, v
         case 1: _t->on_pushButton_du_clicked(); break;
         case 2: _t->on_pushButton_precords_clicked(); break;
         case 3: _t->on_pushButton_billing_clicked(); break;
+        case 4: _t->on_pushButton_appointment_clicked(); break;
         default: ;
         }
     }
@@ -98,23 +102,23 @@ void *AdminPage::qt_metacast(const char *_clname)
     if (!_clname) return nullptr;
     if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN9AdminPageE_t>.strings))
         return static_cast<void*>(this);
-    return QWidget::qt_metacast(_clname);
+    return QDialog::qt_metacast(_clname);
 }
 
 int AdminPage::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
 {
-    _id = QWidget::qt_metacall(_c, _id, _a);
+    _id = QDialog::qt_metacall(_c, _id, _a);
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 4)
+        if (_id < 5)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 4;
+        _id -= 5;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 4)
+        if (_id < 5)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 4;
+        _id -= 5;
     }
     return _id;
 }

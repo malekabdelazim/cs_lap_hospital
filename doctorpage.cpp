@@ -24,19 +24,24 @@ DoctorPage::~DoctorPage()
 
 void DoctorPage::on_pushButton_precords_clicked()
 {
-    patientrecords *recordsPage = new patientrecords(nullptr, "doctor");
+    this->hide(); // Hide the dashboard
+
+    // CHANGE 'nullptr' TO 'this'
+    patientrecords *recordsPage = new patientrecords(this, "doctor");
     recordsPage->show();
 }
 
 void DoctorPage::on_pushButton_appointment_clicked()
 {
-    Appointmentpage *apptPage = new Appointmentpage(this);
+    this->hide();
+    Appointmentpage *apptPage = new Appointmentpage(this, "doctor");
     apptPage->show();
 }
 
 void DoctorPage::on_pushButton_billing_clicked()
 {
-    billingpage *billPage = new billingpage(nullptr, "doctor");
+    this->hide();
+    billingpage *billPage = new billingpage(this, "doctor");
     billPage->show();
 }
 

@@ -2,6 +2,7 @@
 #include "ui_receptionistpage.h"
 #include "patientrecords.h"
 #include "billingpage.h"
+#include "appointmentpage.h"
 
 receptionistpage::receptionistpage(QWidget *parent)
     : QDialog(parent)
@@ -20,14 +21,22 @@ receptionistpage::~receptionistpage()
     delete ui;
 }
 void receptionistpage::on_pushButton_precords_clicked()
-{
-    patientrecords *recordsPage = new patientrecords(nullptr, "receptionist");
+{ this->hide();
+    patientrecords *recordsPage = new patientrecords(this, "receptionist");
     recordsPage->show();
 }
 
 void receptionistpage::on_pushButton_billing_clicked()
-{
-    billingpage *billPage = new billingpage(nullptr, "receptionist");
+{ this->hide();
+    billingpage *billPage = new billingpage(this, "receptionist");
     billPage->show();
+}
+
+
+void receptionistpage::on_pushButton_appointment_clicked()
+{
+    this->hide();
+    Appointmentpage *apptPage = new Appointmentpage(this, "receptionist");
+    apptPage->show();
 }
 

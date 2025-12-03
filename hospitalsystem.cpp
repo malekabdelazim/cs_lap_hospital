@@ -7,12 +7,19 @@
 #include <QDir>
 #include <QCoreApplication>
 #include <QDebug>
+#include <QStandardPaths>
 
-
+QString getFilePath(const QString &fileName) {
+    // This finds the standard AppData folder for your OS
+    QString path = QStandardPaths::writableLocation(QStandardPaths::AppDataLocation);
+    QDir dir(path);
+    if (!dir.exists()) dir.mkpath("."); // Create folder if it doesn't exist
+    return dir.filePath(fileName);
+}
 HospitalSystem::HospitalSystem() {}
 void HospitalSystem::loadUsers()
 {
-    QString filepath = QDir(QCoreApplication::applicationDirPath()).filePath("data/users.txt");
+QString filepath = getFilePath("users.txt");
     QFile file(filepath);
 
     if (!file.open(QIODevice::ReadOnly | QIODevice::Text)) {
@@ -40,7 +47,7 @@ void HospitalSystem::loadUsers()
 
 void HospitalSystem::saveUsers()
 {
-    QString filepath = QDir(QCoreApplication::applicationDirPath()).filePath("data/users.txt");
+  QString filepath = getFilePath("users.txt");
     QFile file(filepath);
 
     if (!file.open(QIODevice::WriteOnly | QIODevice::Text)) {

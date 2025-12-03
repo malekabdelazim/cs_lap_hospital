@@ -41,19 +41,19 @@ template <> constexpr inline auto Appointmentpage::qt_create_metaobjectdata<qt_m
         "Appointmentpage",
         "on_pushButton_add_clicked",
         "",
-        "on_pushButton_edit_clicked",
         "on_pushButton_delete_clicked",
-        "on_pushButton_clear_clicked"
+        "on_pushButton_clear_clicked",
+        "on_pushButton_Back_clicked"
     };
 
     QtMocHelpers::UintData qt_methods {
         // Slot 'on_pushButton_add_clicked'
         QtMocHelpers::SlotData<void()>(1, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_pushButton_edit_clicked'
-        QtMocHelpers::SlotData<void()>(3, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'on_pushButton_delete_clicked'
-        QtMocHelpers::SlotData<void()>(4, 2, QMC::AccessPrivate, QMetaType::Void),
+        QtMocHelpers::SlotData<void()>(3, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'on_pushButton_clear_clicked'
+        QtMocHelpers::SlotData<void()>(4, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_pushButton_Back_clicked'
         QtMocHelpers::SlotData<void()>(5, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
@@ -79,9 +79,9 @@ void Appointmentpage::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int 
     if (_c == QMetaObject::InvokeMetaMethod) {
         switch (_id) {
         case 0: _t->on_pushButton_add_clicked(); break;
-        case 1: _t->on_pushButton_edit_clicked(); break;
-        case 2: _t->on_pushButton_delete_clicked(); break;
-        case 3: _t->on_pushButton_clear_clicked(); break;
+        case 1: _t->on_pushButton_delete_clicked(); break;
+        case 2: _t->on_pushButton_clear_clicked(); break;
+        case 3: _t->on_pushButton_Back_clicked(); break;
         default: ;
         }
     }

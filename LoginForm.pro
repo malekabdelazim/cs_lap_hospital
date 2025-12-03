@@ -1,5 +1,5 @@
 QT       += core gui \
-    quick
+    quick charts
 
 greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
 
@@ -12,13 +12,16 @@ CONFIG += c++17
 SOURCES += \
     adminclass.cpp \
     adminpage.cpp \
+    appointmentmanager.cpp \
     appointmentpage.cpp \
+    billingmanager.cpp \
     billingpage.cpp \
     doctorclass.cpp \
     doctorpage.cpp \
     hospitalsystem.cpp \
     main.cpp \
     loginform.cpp \
+    patientmanager.cpp \
     patientrecords.cpp \
     receptionistclass.cpp \
     receptionistpage.cpp \
@@ -27,12 +30,15 @@ SOURCES += \
 HEADERS += \
     adminclass.h \
     adminpage.h \
+    appointmentmanager.h \
     appointmentpage.h \
+    billingmanager.h \
     billingpage.h \
     doctorclass.h \
     doctorpage.h \
     hospitalsystem.h \
     loginform.h \
+    patientmanager.h \
     patientrecords.h \
     receptionistclass.h \
     receptionistpage.h \

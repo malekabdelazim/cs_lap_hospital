@@ -22,6 +22,8 @@ public:
 
        void on_pushButton_billing_clicked();
 
+   void on_pushButton_appointment_clicked();
+
    private:
     Ui::receptionistpage *ui;
 };
