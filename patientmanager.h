@@ -7,8 +7,8 @@
 #include <QTextStream>
 #include <QCoreApplication>
 #include <QDir>
+#include <QStack>
 
-// Data structure for a single patient
 struct Patient {
     QString id;
     QString name;
@@ -17,20 +17,33 @@ struct Patient {
     QString history;
 };
 
+enum ActionType { Add, Delete, Update };
+
+struct PatientAction {
+    ActionType type;
+    Patient patient;
+    Patient oldPatient;
+};
+
 class PatientManager
 {
 public:
     PatientManager();
 
-    // Core Operations
     QList<Patient> getAllPatients();
     bool addPatient(const Patient &p);
     bool deletePatient(const QString &id);
     bool updatePatient(const Patient &p);
 
+    bool undo();
+    bool redo();
+
 private:
     QString filePath;
-    void saveAll(const QList<Patient> &patients); // Helper to rewrite file
+    void saveAll(const QList<Patient> &patients);
+
+    QStack<PatientAction> undoStack;
+    QStack<PatientAction> redoStack;
 };
 
 #endif // PATIENTMANAGER_H

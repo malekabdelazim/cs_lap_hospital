@@ -3,6 +3,7 @@
 #include "appointmentpage.h"
 #include "patientrecords.h"
 #include "billingpage.h"
+#include "loginform.h"
 
 DoctorPage::DoctorPage(QWidget *parent)
     : QDialog(parent)
@@ -24,9 +25,9 @@ DoctorPage::~DoctorPage()
 
 void DoctorPage::on_pushButton_precords_clicked()
 {
-    this->hide(); // Hide the dashboard
+    this->hide();
 
-    // CHANGE 'nullptr' TO 'this'
+
     patientrecords *recordsPage = new patientrecords(this, "doctor");
     recordsPage->show();
 }
@@ -49,9 +50,8 @@ void DoctorPage::on_pushButton_billing_clicked()
 
 void DoctorPage::on_pushButton_logout_clicked()
 {
-    this->close();
-    if(parentWidget()) {
-        parentWidget()->show();
-    }
+    this->hide();
+    LoginForm *login = new LoginForm(nullptr);
+    login->show();
 }
 

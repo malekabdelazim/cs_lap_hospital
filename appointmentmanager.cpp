@@ -81,3 +81,22 @@ void AppointmentManager::saveAll(const QList<Appointment> &list)
         file.close();
     }
 }
+bool AppointmentManager::updateAppointment(const Appointment &updatedAppt)
+{
+    QList<Appointment> all = getAllAppointments();
+    bool found = false;
+
+    for(int i = 0; i < all.size(); ++i) {
+        if(all[i].id == updatedAppt.id) {
+            all[i] = updatedAppt;
+            found = true;
+            break;
+        }
+    }
+
+    if(found) {
+        saveAll(all);
+        return true;
+    }
+    return false;
+}

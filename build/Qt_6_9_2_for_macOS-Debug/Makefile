@@ -14,10 +14,10 @@ EQ            = =
 
 CC            = /Library/Developer/CommandLineTools/usr/bin/clang
 CXX           = /Library/Developer/CommandLineTools/usr/bin/clang++
-DEFINES       = -DQT_QML_DEBUG -DQT_QUICK_LIB -DQT_OPENGL_LIB -DQT_WIDGETS_LIB -DQT_GUI_LIB -DQT_QMLMETA_LIB -DQT_QMLMODELS_LIB -DQT_QMLWORKERSCRIPT_LIB -DQT_QML_LIB -DQT_QMLINTEGRATION_LIB -DQT_NETWORK_LIB -DQT_CORE_LIB
+DEFINES       = -DQT_QML_DEBUG -DQT_QUICK_LIB -DQT_CHARTS_LIB -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_WIDGETS_LIB -DQT_GUI_LIB -DQT_QMLMETA_LIB -DQT_QMLMODELS_LIB -DQT_QMLWORKERSCRIPT_LIB -DQT_QML_LIB -DQT_QMLINTEGRATION_LIB -DQT_NETWORK_LIB -DQT_CORE_LIB
 CFLAGS        = -pipe -g $(EXPORT_ARCH_ARGS) -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mmacosx-version-min=12 -Wall -Wextra $(DEFINES)
 CXXFLAGS      = -pipe -stdlib=libc++ -g -std=gnu++1z $(EXPORT_ARCH_ARGS) -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mmacosx-version-min=12 -Wall -Wextra $(DEFINES)
-INCPATH       = -I../../../cs_lap_hospital\ 2.07.20 AM -I. -I../../../../Downloads/6.9.2/macos/lib/QtQuick.framework/Headers -I../../../../Downloads/6.9.2/macos/lib/QtOpenGL.framework/Headers -I../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers -I../../../../Downloads/6.9.2/macos/lib/QtGui.framework/Headers -I../../../../Downloads/6.9.2/macos/lib/QtQmlMeta.framework/Headers -I../../../../Downloads/6.9.2/macos/lib/QtQmlModels.framework/Headers -I../../../../Downloads/6.9.2/macos/lib/QtQmlWorkerScript.framework/Headers -I../../../../Downloads/6.9.2/macos/lib/QtQml.framework/Headers -I../../../../Downloads/6.9.2/macos/include -I../../../../Downloads/6.9.2/macos/include/QtQmlIntegration -I../../../../Downloads/6.9.2/macos/lib/QtNetwork.framework/Headers -I../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers -I. -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework/Headers -I. -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework/Headers -I../../../../Downloads/6.9.2/macos/mkspecs/macx-clang -F/Users/omarwael/Downloads/6.9.2/macos/lib
+INCPATH       = -I../../../Final -I. -I../../../6.9.2/macos/lib/QtQuick.framework/Headers -I../../../6.9.2/macos/lib/QtCharts.framework/Headers -I../../../6.9.2/macos/lib/QtOpenGLWidgets.framework/Headers -I../../../6.9.2/macos/lib/QtOpenGL.framework/Headers -I../../../6.9.2/macos/lib/QtWidgets.framework/Headers -I../../../6.9.2/macos/lib/QtGui.framework/Headers -I../../../6.9.2/macos/lib/QtQmlMeta.framework/Headers -I../../../6.9.2/macos/lib/QtQmlModels.framework/Headers -I../../../6.9.2/macos/lib/QtQmlWorkerScript.framework/Headers -I../../../6.9.2/macos/lib/QtQml.framework/Headers -I../../../6.9.2/macos/include -I../../../6.9.2/macos/include/QtQmlIntegration -I../../../6.9.2/macos/lib/QtNetwork.framework/Headers -I../../../6.9.2/macos/lib/QtCore.framework/Headers -I. -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework/Headers -I. -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework/Headers -I../../../6.9.2/macos/mkspecs/macx-clang -F/Users/omarwael/Downloads/6.9.2/macos/lib
 QMAKE         = /Users/omarwael/Downloads/6.9.2/macos/bin/qmake
 DEL_FILE      = rm -f
 CHK_DIR_EXISTS= test -d
@@ -37,10 +37,10 @@ MOVE          = mv -f
 TAR           = tar -cf
 COMPRESS      = gzip -9f
 DISTNAME      = LoginForm1.0.0
-DISTDIR = /Users/omarwael/Desktop/cs_lap_hospital\ 2.07.20 AM/build/Qt_6_9_2_for_macOS-Debug/.tmp/LoginForm1.0.0
+DISTDIR = /Users/omarwael/Downloads/Final/build/Qt_6_9_2_for_macOS-Debug/.tmp/LoginForm1.0.0
 LINK          = /Library/Developer/CommandLineTools/usr/bin/clang++
 LFLAGS        = -stdlib=libc++ -headerpad_max_install_names $(EXPORT_ARCH_ARGS) -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mmacosx-version-min=12 -Wl,-rpath,@executable_path/../Frameworks -Wl,-rpath,/Users/omarwael/Downloads/6.9.2/macos/lib
-LIBS          = $(SUBLIBS) -F/Users/omarwael/Downloads/6.9.2/macos/lib -framework QtQuick -framework QtOpenGL -framework QtWidgets -framework QtGui -framework AppKit -framework ImageIO -framework Metal -framework QtQmlMeta -framework QtQmlModels -framework QtQmlWorkerScript -framework QtQml -framework QtNetwork -framework QtCore -framework IOKit -framework DiskArbitration -framework UniformTypeIdentifiers -framework OpenGL   
+LIBS          = $(SUBLIBS) -F/Users/omarwael/Downloads/6.9.2/macos/lib -framework QtQuick -framework QtCharts -framework QtOpenGLWidgets -framework QtOpenGL -framework QtWidgets -framework QtGui -framework AppKit -framework ImageIO -framework Metal -framework QtQmlMeta -framework QtQmlModels -framework QtQmlWorkerScript -framework QtQml -framework QtNetwork -framework QtCore -framework IOKit -framework DiskArbitration -framework UniformTypeIdentifiers -framework OpenGL   
 AR            = /Library/Developer/CommandLineTools/usr/bin/ar cq
 RANLIB        = /Library/Developer/CommandLineTools/usr/bin/ranlib -s
 SED           = sed
@@ -54,13 +54,16 @@ OBJECTS_DIR   = ./
 
 SOURCES       = ../../adminclass.cpp \
 		../../adminpage.cpp \
+		../../appointmentmanager.cpp \
 		../../appointmentpage.cpp \
+		../../billingmanager.cpp \
 		../../billingpage.cpp \
 		../../doctorclass.cpp \
 		../../doctorpage.cpp \
 		../../hospitalsystem.cpp \
 		../../main.cpp \
 		../../loginform.cpp \
+		../../patientmanager.cpp \
 		../../patientrecords.cpp \
 		../../receptionistclass.cpp \
 		../../receptionistpage.cpp \
@@ -73,13 +76,16 @@ SOURCES       = ../../adminclass.cpp \
 		moc_receptionistpage.cpp
 OBJECTS       = adminclass.o \
 		adminpage.o \
+		appointmentmanager.o \
 		appointmentpage.o \
+		billingmanager.o \
 		billingpage.o \
 		doctorclass.o \
 		doctorpage.o \
 		hospitalsystem.o \
 		main.o \
 		loginform.o \
+		patientmanager.o \
 		patientrecords.o \
 		receptionistclass.o \
 		receptionistpage.o \
@@ -92,274 +98,280 @@ OBJECTS       = adminclass.o \
 		moc_patientrecords.o \
 		moc_receptionistpage.o
 DIST          = ../../data/users.txt \
-		/Downloads/6.9.2/macos/mkspecs/features/spec_pre.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/device_config.prf \
-		/Downloads/6.9.2/macos/mkspecs/common/unix.conf \
-		/Downloads/6.9.2/macos/mkspecs/common/mac.conf \
-		/Downloads/6.9.2/macos/mkspecs/common/macx.conf \
-		/Downloads/6.9.2/macos/mkspecs/common/sanitize.conf \
-		/Downloads/6.9.2/macos/mkspecs/common/gcc-base.conf \
-		/Downloads/6.9.2/macos/mkspecs/common/gcc-base-mac.conf \
-		/Downloads/6.9.2/macos/mkspecs/common/clang.conf \
-		/Downloads/6.9.2/macos/mkspecs/common/clang-mac.conf \
-		/Downloads/6.9.2/macos/mkspecs/qconfig.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_ext_freetype.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_ext_libjpeg.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_ext_libpng.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_ext_openxr_loader.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_charts.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_charts_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_chartsqml.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_chartsqml_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_concurrent.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_concurrent_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_core.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_core_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_dbus.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_dbus_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_designer.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_designer_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_designercomponents_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_devicediscovery_support_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_example_icons_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_examples_asset_downloader_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_fb_support_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_ffmpegmediapluginimpl_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_freetype_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_gui.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_gui_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_harfbuzz_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_help.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_help_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_jpeg_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsanimation.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsanimation_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsfolderlistmodel.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsfolderlistmodel_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsplatform.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsplatform_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsqmlmodels.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsqmlmodels_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labssettings.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labssettings_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labssharedimage.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labssharedimage_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labswavefrontmesh.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labswavefrontmesh_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_linguist.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_multimedia.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_multimedia_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_multimediaquick_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_multimediatestlibprivate_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_multimediawidgets.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_multimediawidgets_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_network.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_network_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_opengl.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_opengl_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_openglwidgets.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_openglwidgets_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_packetprotocol_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_png_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_printsupport.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_printsupport_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qdoccatch_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qdoccatchconversions_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qdoccatchgenerators_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qml.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qml_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlassetdownloader.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlassetdownloader_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlcompiler.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlcompiler_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlcore.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlcore_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmldebug_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmldom_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlformat_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlintegration.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlintegration_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmllocalstorage.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmllocalstorage_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlls_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlmeta.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlmeta_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlmodels.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlmodels_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlnetwork.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlnetwork_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmltest.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmltest_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmltoolingsettings_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmltyperegistrar_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlworkerscript.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlworkerscript_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlxmllistmodel.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlxmllistmodel_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3d.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3d_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetimport.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetimport_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetutils.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetutils_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3deffects.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3deffects_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dglslparser_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpers.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpers_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpersimpl.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpersimpl_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3diblbaker.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3diblbaker_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticleeffects.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticleeffects_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticles.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticles_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3druntimerender.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3druntimerender_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dspatialaudio_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dutils.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dutils_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dxr.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dxr_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basic.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basic_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusion.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusion_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imagine.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imagine_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2impl.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2impl_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2iosstyleimpl.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2iosstyleimpl_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2macosstyleimpl.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2macosstyleimpl_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2material.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2material_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universal.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universal_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrolstestutilsprivate_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2quickimpl.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2quickimpl_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2utils.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2utils_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickeffects.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickeffects_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicklayouts.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicklayouts_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickparticles_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickshapes_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicktemplates2.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicktemplates2_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicktestutilsprivate_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicktimeline.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicktimeline_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicktimelineblendtrees.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicktimelineblendtrees_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickvectorimage.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickvectorimage_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickvectorimagegenerator_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickwidgets.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickwidgets_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_shadertools.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_shadertools_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_spatialaudio.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_spatialaudio_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_sql.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_sql_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_svg.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_svg_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_svgwidgets.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_svgwidgets_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_testinternals_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_testlib.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_testlib_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_tools_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_uiplugin.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_uitools.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_uitools_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_widgets.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_widgets_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_xml.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_lib_xml_private.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwinbluetoothpermission.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwincalendarpermission.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwincamerapermission.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwincontactspermission.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwinlocationpermission.pri \
-		/Downloads/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwinmicrophonepermission.pri \
-		/Downloads/6.9.2/macos/mkspecs/features/qt_functions.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/qt_config.prf \
-		/Downloads/6.9.2/macos/mkspecs/macx-clang/qmake.conf \
-		/Downloads/6.9.2/macos/mkspecs/features/spec_post.prf \
+		/Users/6.9.2/macos/mkspecs/features/spec_pre.prf \
+		/Users/6.9.2/macos/mkspecs/features/device_config.prf \
+		/Users/6.9.2/macos/mkspecs/common/unix.conf \
+		/Users/6.9.2/macos/mkspecs/common/mac.conf \
+		/Users/6.9.2/macos/mkspecs/common/macx.conf \
+		/Users/6.9.2/macos/mkspecs/common/sanitize.conf \
+		/Users/6.9.2/macos/mkspecs/common/gcc-base.conf \
+		/Users/6.9.2/macos/mkspecs/common/gcc-base-mac.conf \
+		/Users/6.9.2/macos/mkspecs/common/clang.conf \
+		/Users/6.9.2/macos/mkspecs/common/clang-mac.conf \
+		/Users/6.9.2/macos/mkspecs/qconfig.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_ext_freetype.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_ext_libjpeg.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_ext_libpng.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_ext_openxr_loader.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_charts.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_charts_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_chartsqml.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_chartsqml_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_concurrent.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_concurrent_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_core.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_core_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_dbus.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_dbus_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_designer.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_designer_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_designercomponents_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_devicediscovery_support_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_example_icons_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_examples_asset_downloader_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_fb_support_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_ffmpegmediapluginimpl_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_freetype_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_gui.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_gui_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_harfbuzz_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_help.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_help_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_jpeg_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_labsanimation.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_labsanimation_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_labsfolderlistmodel.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_labsfolderlistmodel_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_labsplatform.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_labsplatform_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_labsqmlmodels.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_labsqmlmodels_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_labssettings.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_labssettings_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_labssharedimage.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_labssharedimage_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_labswavefrontmesh.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_labswavefrontmesh_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_linguist.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_multimedia.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_multimedia_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_multimediaquick_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_multimediatestlibprivate_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_multimediawidgets.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_multimediawidgets_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_network.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_network_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_opengl.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_opengl_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_openglwidgets.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_openglwidgets_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_packetprotocol_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_png_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_printsupport.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_printsupport_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qdoccatch_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qdoccatchconversions_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qdoccatchgenerators_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qml.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qml_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmlassetdownloader.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmlassetdownloader_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmlcompiler.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmlcompiler_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmlcore.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmlcore_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmldebug_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmldom_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmlformat_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmlintegration.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmlintegration_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmllocalstorage.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmllocalstorage_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmlls_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmlmeta.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmlmeta_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmlmodels.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmlmodels_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmlnetwork.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmlnetwork_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmltest.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmltest_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmltoolingsettings_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmltyperegistrar_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmlworkerscript.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmlworkerscript_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmlxmllistmodel.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_qmlxmllistmodel_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3d.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3d_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetimport.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetimport_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetutils.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetutils_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3deffects.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3deffects_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3dglslparser_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpers.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpers_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpersimpl.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpersimpl_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3diblbaker.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3diblbaker_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticleeffects.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticleeffects_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticles.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticles_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3druntimerender.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3druntimerender_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3dspatialaudio_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3dutils.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3dutils_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3dxr.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick3dxr_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quick_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basic.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basic_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusion.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusion_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imagine.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imagine_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2impl.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2impl_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2iosstyleimpl.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2iosstyleimpl_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2macosstyleimpl.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2macosstyleimpl_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2material.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2material_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universal.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universal_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrolstestutilsprivate_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2quickimpl.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2quickimpl_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2utils.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2utils_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickeffects.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickeffects_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quicklayouts.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quicklayouts_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickparticles_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickshapes_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quicktemplates2.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quicktemplates2_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quicktestutilsprivate_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quicktimeline.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quicktimeline_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quicktimelineblendtrees.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quicktimelineblendtrees_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickvectorimage.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickvectorimage_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickvectorimagegenerator_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickwidgets.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_quickwidgets_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_shadertools.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_shadertools_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_spatialaudio.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_spatialaudio_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_sql.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_sql_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_svg.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_svg_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_svgwidgets.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_svgwidgets_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_testinternals_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_testlib.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_testlib_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_tools_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_uiplugin.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_uitools.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_uitools_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_widgets.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_widgets_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_xml.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_lib_xml_private.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwinbluetoothpermission.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwincalendarpermission.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwincamerapermission.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwincontactspermission.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwinlocationpermission.pri \
+		/Users/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwinmicrophonepermission.pri \
+		/Users/6.9.2/macos/mkspecs/features/qt_functions.prf \
+		/Users/6.9.2/macos/mkspecs/features/qt_config.prf \
+		/Users/6.9.2/macos/mkspecs/macx-clang/qmake.conf \
+		/Users/6.9.2/macos/mkspecs/features/spec_post.prf \
 		../../.qmake.stash \
-		/Downloads/6.9.2/macos/mkspecs/features/exclusive_builds.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/mac/sdk.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/toolchain.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/mac/toolchain.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/default_pre.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/mac/default_pre.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/resolve_config.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/default_post.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/mac/default_post.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/mac/objective_c.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/qml_debug.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/mac/mac.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/warn_on.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/permissions.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/qt.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/resources_functions.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/resources.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/moc.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/unix/opengl.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/uic.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/unix/thread.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/qmake_use.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/file_copies.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/mac/rez.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/mac/asset_catalogs.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/testcase_targets.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/exceptions.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/yacc.prf \
-		/Downloads/6.9.2/macos/mkspecs/features/lex.prf \
+		/Users/6.9.2/macos/mkspecs/features/exclusive_builds.prf \
+		/Users/6.9.2/macos/mkspecs/features/mac/sdk.prf \
+		/Users/6.9.2/macos/mkspecs/features/toolchain.prf \
+		/Users/6.9.2/macos/mkspecs/features/mac/toolchain.prf \
+		/Users/6.9.2/macos/mkspecs/features/default_pre.prf \
+		/Users/6.9.2/macos/mkspecs/features/mac/default_pre.prf \
+		/Users/6.9.2/macos/mkspecs/features/resolve_config.prf \
+		/Users/6.9.2/macos/mkspecs/features/default_post.prf \
+		/Users/6.9.2/macos/mkspecs/features/mac/default_post.prf \
+		/Users/6.9.2/macos/mkspecs/features/mac/objective_c.prf \
+		/Users/6.9.2/macos/mkspecs/features/qml_debug.prf \
+		/Users/6.9.2/macos/mkspecs/features/mac/mac.prf \
+		/Users/6.9.2/macos/mkspecs/features/warn_on.prf \
+		/Users/6.9.2/macos/mkspecs/features/permissions.prf \
+		/Users/6.9.2/macos/mkspecs/features/qt.prf \
+		/Users/6.9.2/macos/mkspecs/features/resources_functions.prf \
+		/Users/6.9.2/macos/mkspecs/features/resources.prf \
+		/Users/6.9.2/macos/mkspecs/features/moc.prf \
+		/Users/6.9.2/macos/mkspecs/features/unix/opengl.prf \
+		/Users/6.9.2/macos/mkspecs/features/uic.prf \
+		/Users/6.9.2/macos/mkspecs/features/unix/thread.prf \
+		/Users/6.9.2/macos/mkspecs/features/qmake_use.prf \
+		/Users/6.9.2/macos/mkspecs/features/file_copies.prf \
+		/Users/6.9.2/macos/mkspecs/features/mac/rez.prf \
+		/Users/6.9.2/macos/mkspecs/features/mac/asset_catalogs.prf \
+		/Users/6.9.2/macos/mkspecs/features/testcase_targets.prf \
+		/Users/6.9.2/macos/mkspecs/features/exceptions.prf \
+		/Users/6.9.2/macos/mkspecs/features/yacc.prf \
+		/Users/6.9.2/macos/mkspecs/features/lex.prf \
 		../../../../LoginForm.pro ../../adminclass.h \
 		../../adminpage.h \
+		../../appointmentmanager.h \
 		../../appointmentpage.h \
+		../../billingmanager.h \
 		../../billingpage.h \
 		../../doctorclass.h \
 		../../doctorpage.h \
 		../../hospitalsystem.h \
 		../../loginform.h \
+		../../patientmanager.h \
 		../../patientrecords.h \
 		../../receptionistclass.h \
 		../../receptionistpage.h \
 		../../userclass.h ../../adminclass.cpp \
 		../../adminpage.cpp \
+		../../appointmentmanager.cpp \
 		../../appointmentpage.cpp \
+		../../billingmanager.cpp \
 		../../billingpage.cpp \
 		../../doctorclass.cpp \
 		../../doctorpage.cpp \
 		../../hospitalsystem.cpp \
 		../../main.cpp \
 		../../loginform.cpp \
+		../../patientmanager.cpp \
 		../../patientrecords.cpp \
 		../../receptionistclass.cpp \
 		../../receptionistpage.cpp \
@@ -370,14 +382,14 @@ TARGET        = LoginForm.app/Contents/MacOS/LoginForm
 
 ####### Custom Variables
 EXPORT_QMAKE_MAC_SDK = macosx
-EXPORT_QMAKE_MAC_SDK_VERSION = 26.0
+EXPORT_QMAKE_MAC_SDK_VERSION = 26.1
 EXPORT_QMAKE_XCODE_DEVELOPER_PATH = /Library/Developer/CommandLineTools
-EXPORT__QMAKE_STASH_ = /Users/omarwael/Desktop/cs_lap_hospital 2.07.20 AM/build/Qt_6_9_2_for_macOS-Debug/.qmake.stash
+EXPORT__QMAKE_STASH_ = /Users/omarwael/Downloads/Final/build/Qt_6_9_2_for_macOS-Debug/.qmake.stash
 EXPORT_VALID_ARCHS = x86_64 arm64
 EXPORT_DEFAULT_ARCHS = arm64
 EXPORT_ARCHS = $(filter $(EXPORT_VALID_ARCHS), $(if $(ARCHS), $(ARCHS), $(if $(EXPORT_DEFAULT_ARCHS), $(EXPORT_DEFAULT_ARCHS), $(EXPORT_VALID_ARCHS))))
 EXPORT_ARCH_ARGS = $(foreach arch, $(if $(EXPORT_ARCHS), $(EXPORT_ARCHS), $(EXPORT_VALID_ARCHS)), -arch $(arch))
-EXPORT__PRO_FILE_ = /Users/omarwael/Desktop/cs_lap_hospital 2.07.20 AM/LoginForm.pro
+EXPORT__PRO_FILE_ = /Users/omarwael/Downloads/Final/LoginForm.pro
 
 
 include /Users/omarwael/Downloads/6.9.2/macos/mkspecs/features/mac/sdk.mk
@@ -388,525 +400,529 @@ LoginForm.app/Contents/MacOS/LoginForm: ui_adminpage.h ui_appointmentpage.h ui_b
 	@test -d LoginForm.app/Contents/MacOS/ || mkdir -p LoginForm.app/Contents/MacOS/
 	$(LINK) $(LFLAGS) -o $(TARGET)  $(OBJECTS) $(OBJCOMP) $(LIBS)
 
-Makefile: ../../LoginForm.pro ../../../../Downloads/6.9.2/macos/mkspecs/features/spec_pre.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/device_config.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/common/unix.conf \
-		../../../../Downloads/6.9.2/macos/mkspecs/common/mac.conf \
-		../../../../Downloads/6.9.2/macos/mkspecs/common/macx.conf \
-		../../../../Downloads/6.9.2/macos/mkspecs/common/sanitize.conf \
-		../../../../Downloads/6.9.2/macos/mkspecs/common/gcc-base.conf \
-		../../../../Downloads/6.9.2/macos/mkspecs/common/gcc-base-mac.conf \
-		../../../../Downloads/6.9.2/macos/mkspecs/common/clang.conf \
-		../../../../Downloads/6.9.2/macos/mkspecs/common/clang-mac.conf \
-		../../../../Downloads/6.9.2/macos/mkspecs/qconfig.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_ext_freetype.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_ext_libjpeg.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_ext_libpng.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_ext_openxr_loader.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_charts.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_charts_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_chartsqml.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_chartsqml_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_concurrent.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_concurrent_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_core.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_core_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_dbus.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_dbus_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_designer.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_designer_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_designercomponents_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_devicediscovery_support_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_example_icons_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_examples_asset_downloader_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_fb_support_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_ffmpegmediapluginimpl_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_freetype_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_gui.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_gui_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_harfbuzz_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_help.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_help_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_jpeg_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsanimation.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsanimation_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsfolderlistmodel.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsfolderlistmodel_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsplatform.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsplatform_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsqmlmodels.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsqmlmodels_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labssettings.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labssettings_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labssharedimage.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labssharedimage_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labswavefrontmesh.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labswavefrontmesh_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_linguist.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_multimedia.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_multimedia_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_multimediaquick_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_multimediatestlibprivate_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_multimediawidgets.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_multimediawidgets_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_network.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_network_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_opengl.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_opengl_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_openglwidgets.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_openglwidgets_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_packetprotocol_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_png_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_printsupport.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_printsupport_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qdoccatch_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qdoccatchconversions_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qdoccatchgenerators_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qml.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qml_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlassetdownloader.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlassetdownloader_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlcompiler.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlcompiler_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlcore.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlcore_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmldebug_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmldom_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlformat_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlintegration.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlintegration_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmllocalstorage.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmllocalstorage_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlls_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlmeta.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlmeta_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlmodels.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlmodels_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlnetwork.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlnetwork_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmltest.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmltest_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmltoolingsettings_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmltyperegistrar_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlworkerscript.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlworkerscript_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlxmllistmodel.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlxmllistmodel_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3d.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3d_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetimport.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetimport_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetutils.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetutils_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3deffects.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3deffects_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dglslparser_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpers.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpers_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpersimpl.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpersimpl_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3diblbaker.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3diblbaker_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticleeffects.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticleeffects_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticles.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticles_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3druntimerender.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3druntimerender_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dspatialaudio_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dutils.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dutils_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dxr.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dxr_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basic.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basic_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusion.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusion_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imagine.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imagine_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2impl.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2impl_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2iosstyleimpl.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2iosstyleimpl_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2macosstyleimpl.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2macosstyleimpl_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2material.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2material_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universal.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universal_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrolstestutilsprivate_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2quickimpl.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2quickimpl_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2utils.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2utils_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickeffects.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickeffects_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicklayouts.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicklayouts_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickparticles_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickshapes_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicktemplates2.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicktemplates2_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicktestutilsprivate_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicktimeline.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicktimeline_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicktimelineblendtrees.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicktimelineblendtrees_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickvectorimage.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickvectorimage_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickvectorimagegenerator_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickwidgets.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickwidgets_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_shadertools.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_shadertools_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_spatialaudio.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_spatialaudio_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_sql.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_sql_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_svg.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_svg_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_svgwidgets.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_svgwidgets_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_testinternals_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_testlib.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_testlib_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_tools_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_uiplugin.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_uitools.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_uitools_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_widgets.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_widgets_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_xml.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_xml_private.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwinbluetoothpermission.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwincalendarpermission.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwincamerapermission.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwincontactspermission.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwinlocationpermission.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwinmicrophonepermission.pri \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/qt_functions.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/qt_config.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/macx-clang/qmake.conf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/spec_post.prf \
+Makefile: ../../LoginForm.pro ../../../6.9.2/macos/mkspecs/features/spec_pre.prf \
+		../../../6.9.2/macos/mkspecs/features/device_config.prf \
+		../../../6.9.2/macos/mkspecs/common/unix.conf \
+		../../../6.9.2/macos/mkspecs/common/mac.conf \
+		../../../6.9.2/macos/mkspecs/common/macx.conf \
+		../../../6.9.2/macos/mkspecs/common/sanitize.conf \
+		../../../6.9.2/macos/mkspecs/common/gcc-base.conf \
+		../../../6.9.2/macos/mkspecs/common/gcc-base-mac.conf \
+		../../../6.9.2/macos/mkspecs/common/clang.conf \
+		../../../6.9.2/macos/mkspecs/common/clang-mac.conf \
+		../../../6.9.2/macos/mkspecs/qconfig.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_ext_freetype.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_ext_libjpeg.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_ext_libpng.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_ext_openxr_loader.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_charts.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_charts_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_chartsqml.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_chartsqml_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_concurrent.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_concurrent_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_core.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_core_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_dbus.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_dbus_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_designer.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_designer_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_designercomponents_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_devicediscovery_support_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_example_icons_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_examples_asset_downloader_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_fb_support_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_ffmpegmediapluginimpl_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_freetype_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_gui.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_gui_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_harfbuzz_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_help.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_help_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_jpeg_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_labsanimation.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_labsanimation_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_labsfolderlistmodel.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_labsfolderlistmodel_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_labsplatform.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_labsplatform_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_labsqmlmodels.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_labsqmlmodels_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_labssettings.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_labssettings_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_labssharedimage.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_labssharedimage_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_labswavefrontmesh.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_labswavefrontmesh_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_linguist.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_multimedia.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_multimedia_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_multimediaquick_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_multimediatestlibprivate_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_multimediawidgets.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_multimediawidgets_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_network.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_network_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_opengl.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_opengl_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_openglwidgets.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_openglwidgets_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_packetprotocol_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_png_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_printsupport.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_printsupport_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qdoccatch_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qdoccatchconversions_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qdoccatchgenerators_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qml.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qml_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlassetdownloader.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlassetdownloader_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlcompiler.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlcompiler_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlcore.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlcore_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmldebug_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmldom_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlformat_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlintegration.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlintegration_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmllocalstorage.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmllocalstorage_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlls_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlmeta.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlmeta_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlmodels.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlmodels_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlnetwork.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlnetwork_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmltest.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmltest_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmltoolingsettings_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmltyperegistrar_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlworkerscript.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlworkerscript_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlxmllistmodel.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlxmllistmodel_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3d.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3d_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetimport.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetimport_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetutils.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetutils_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3deffects.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3deffects_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dglslparser_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpers.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpers_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpersimpl.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpersimpl_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3diblbaker.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3diblbaker_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticleeffects.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticleeffects_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticles.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticles_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3druntimerender.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3druntimerender_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dspatialaudio_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dutils.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dutils_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dxr.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dxr_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quick_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basic.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basic_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusion.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusion_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imagine.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imagine_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2impl.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2impl_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2iosstyleimpl.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2iosstyleimpl_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2macosstyleimpl.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2macosstyleimpl_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2material.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2material_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universal.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universal_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrolstestutilsprivate_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2quickimpl.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2quickimpl_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2utils.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2utils_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickeffects.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickeffects_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quicklayouts.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quicklayouts_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickparticles_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickshapes_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quicktemplates2.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quicktemplates2_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quicktestutilsprivate_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quicktimeline.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quicktimeline_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quicktimelineblendtrees.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quicktimelineblendtrees_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickvectorimage.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickvectorimage_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickvectorimagegenerator_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickwidgets.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_quickwidgets_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_shadertools.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_shadertools_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_spatialaudio.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_spatialaudio_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_sql.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_sql_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_svg.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_svg_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_svgwidgets.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_svgwidgets_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_testinternals_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_testlib.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_testlib_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_tools_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_uiplugin.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_uitools.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_uitools_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_widgets.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_widgets_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_xml.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_lib_xml_private.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_plugin_qdarwinbluetoothpermission.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_plugin_qdarwincalendarpermission.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_plugin_qdarwincamerapermission.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_plugin_qdarwincontactspermission.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_plugin_qdarwinlocationpermission.pri \
+		../../../6.9.2/macos/mkspecs/modules/qt_plugin_qdarwinmicrophonepermission.pri \
+		../../../6.9.2/macos/mkspecs/features/qt_functions.prf \
+		../../../6.9.2/macos/mkspecs/features/qt_config.prf \
+		../../../6.9.2/macos/mkspecs/macx-clang/qmake.conf \
+		../../../6.9.2/macos/mkspecs/features/spec_post.prf \
 		.qmake.stash \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/exclusive_builds.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/mac/sdk.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/toolchain.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/mac/toolchain.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/default_pre.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/mac/default_pre.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/resolve_config.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/default_post.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/mac/default_post.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/mac/objective_c.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/qml_debug.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/mac/mac.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/warn_on.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/permissions.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/qt.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/resources_functions.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/resources.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/moc.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/unix/opengl.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/uic.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/unix/thread.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/qmake_use.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/file_copies.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/mac/rez.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/mac/asset_catalogs.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/testcase_targets.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/exceptions.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/yacc.prf \
-		../../../../Downloads/6.9.2/macos/mkspecs/features/lex.prf \
+		../../../6.9.2/macos/mkspecs/features/exclusive_builds.prf \
+		../../../6.9.2/macos/mkspecs/features/mac/sdk.prf \
+		../../../6.9.2/macos/mkspecs/features/toolchain.prf \
+		../../../6.9.2/macos/mkspecs/features/mac/toolchain.prf \
+		../../../6.9.2/macos/mkspecs/features/default_pre.prf \
+		../../../6.9.2/macos/mkspecs/features/mac/default_pre.prf \
+		../../../6.9.2/macos/mkspecs/features/resolve_config.prf \
+		../../../6.9.2/macos/mkspecs/features/default_post.prf \
+		../../../6.9.2/macos/mkspecs/features/mac/default_post.prf \
+		../../../6.9.2/macos/mkspecs/features/mac/objective_c.prf \
+		../../../6.9.2/macos/mkspecs/features/qml_debug.prf \
+		../../../6.9.2/macos/mkspecs/features/mac/mac.prf \
+		../../../6.9.2/macos/mkspecs/features/warn_on.prf \
+		../../../6.9.2/macos/mkspecs/features/permissions.prf \
+		../../../6.9.2/macos/mkspecs/features/qt.prf \
+		../../../6.9.2/macos/mkspecs/features/resources_functions.prf \
+		../../../6.9.2/macos/mkspecs/features/resources.prf \
+		../../../6.9.2/macos/mkspecs/features/moc.prf \
+		../../../6.9.2/macos/mkspecs/features/unix/opengl.prf \
+		../../../6.9.2/macos/mkspecs/features/uic.prf \
+		../../../6.9.2/macos/mkspecs/features/unix/thread.prf \
+		../../../6.9.2/macos/mkspecs/features/qmake_use.prf \
+		../../../6.9.2/macos/mkspecs/features/file_copies.prf \
+		../../../6.9.2/macos/mkspecs/features/mac/rez.prf \
+		../../../6.9.2/macos/mkspecs/features/mac/asset_catalogs.prf \
+		../../../6.9.2/macos/mkspecs/features/testcase_targets.prf \
+		../../../6.9.2/macos/mkspecs/features/exceptions.prf \
+		../../../6.9.2/macos/mkspecs/features/yacc.prf \
+		../../../6.9.2/macos/mkspecs/features/lex.prf \
 		../../LoginForm.pro \
-		../../../../Downloads/6.9.2/macos/lib/QtQuick.framework/Resources/QtQuick.prl \
-		../../../../Downloads/6.9.2/macos/lib/QtOpenGL.framework/Resources/QtOpenGL.prl \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Resources/QtWidgets.prl \
-		../../../../Downloads/6.9.2/macos/lib/QtGui.framework/Resources/QtGui.prl \
-		../../../../Downloads/6.9.2/macos/lib/QtQmlMeta.framework/Resources/QtQmlMeta.prl \
-		../../../../Downloads/6.9.2/macos/lib/QtQmlModels.framework/Resources/QtQmlModels.prl \
-		../../../../Downloads/6.9.2/macos/lib/QtQmlWorkerScript.framework/Resources/QtQmlWorkerScript.prl \
-		../../../../Downloads/6.9.2/macos/lib/QtQml.framework/Resources/QtQml.prl \
-		../../../../Downloads/6.9.2/macos/lib/QtNetwork.framework/Resources/QtNetwork.prl \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Resources/QtCore.prl
+		../../../6.9.2/macos/lib/QtQuick.framework/Resources/QtQuick.prl \
+		../../../6.9.2/macos/lib/QtCharts.framework/Resources/QtCharts.prl \
+		../../../6.9.2/macos/lib/QtOpenGLWidgets.framework/Resources/QtOpenGLWidgets.prl \
+		../../../6.9.2/macos/lib/QtOpenGL.framework/Resources/QtOpenGL.prl \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Resources/QtWidgets.prl \
+		../../../6.9.2/macos/lib/QtGui.framework/Resources/QtGui.prl \
+		../../../6.9.2/macos/lib/QtQmlMeta.framework/Resources/QtQmlMeta.prl \
+		../../../6.9.2/macos/lib/QtQmlModels.framework/Resources/QtQmlModels.prl \
+		../../../6.9.2/macos/lib/QtQmlWorkerScript.framework/Resources/QtQmlWorkerScript.prl \
+		../../../6.9.2/macos/lib/QtQml.framework/Resources/QtQml.prl \
+		../../../6.9.2/macos/lib/QtNetwork.framework/Resources/QtNetwork.prl \
+		../../../6.9.2/macos/lib/QtCore.framework/Resources/QtCore.prl
 	$(QMAKE) -o Makefile ../../LoginForm.pro -spec macx-clang CONFIG+=debug CONFIG+=qml_debug
-../../../../Downloads/6.9.2/macos/mkspecs/features/spec_pre.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/device_config.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/common/unix.conf:
-../../../../Downloads/6.9.2/macos/mkspecs/common/mac.conf:
-../../../../Downloads/6.9.2/macos/mkspecs/common/macx.conf:
-../../../../Downloads/6.9.2/macos/mkspecs/common/sanitize.conf:
-../../../../Downloads/6.9.2/macos/mkspecs/common/gcc-base.conf:
-../../../../Downloads/6.9.2/macos/mkspecs/common/gcc-base-mac.conf:
-../../../../Downloads/6.9.2/macos/mkspecs/common/clang.conf:
-../../../../Downloads/6.9.2/macos/mkspecs/common/clang-mac.conf:
-../../../../Downloads/6.9.2/macos/mkspecs/qconfig.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_ext_freetype.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_ext_libjpeg.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_ext_libpng.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_ext_openxr_loader.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_charts.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_charts_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_chartsqml.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_chartsqml_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_concurrent.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_concurrent_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_core.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_core_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_dbus.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_dbus_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_designer.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_designer_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_designercomponents_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_devicediscovery_support_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_example_icons_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_examples_asset_downloader_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_fb_support_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_ffmpegmediapluginimpl_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_freetype_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_gui.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_gui_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_harfbuzz_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_help.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_help_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_jpeg_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsanimation.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsanimation_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsfolderlistmodel.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsfolderlistmodel_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsplatform.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsplatform_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsqmlmodels.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labsqmlmodels_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labssettings.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labssettings_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labssharedimage.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labssharedimage_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labswavefrontmesh.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_labswavefrontmesh_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_linguist.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_multimedia.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_multimedia_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_multimediaquick_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_multimediatestlibprivate_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_multimediawidgets.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_multimediawidgets_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_network.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_network_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_opengl.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_opengl_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_openglwidgets.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_openglwidgets_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_packetprotocol_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_png_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_printsupport.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_printsupport_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qdoccatch_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qdoccatchconversions_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qdoccatchgenerators_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qml.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qml_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlassetdownloader.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlassetdownloader_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlcompiler.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlcompiler_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlcore.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlcore_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmldebug_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmldom_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlformat_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlintegration.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlintegration_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmllocalstorage.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmllocalstorage_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlls_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlmeta.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlmeta_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlmodels.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlmodels_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlnetwork.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlnetwork_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmltest.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmltest_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmltoolingsettings_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmltyperegistrar_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlworkerscript.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlworkerscript_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlxmllistmodel.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_qmlxmllistmodel_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3d.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3d_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetimport.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetimport_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetutils.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetutils_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3deffects.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3deffects_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dglslparser_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpers.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpers_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpersimpl.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpersimpl_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3diblbaker.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3diblbaker_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticleeffects.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticleeffects_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticles.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticles_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3druntimerender.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3druntimerender_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dspatialaudio_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dutils.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dutils_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dxr.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick3dxr_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quick_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basic.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basic_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusion.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusion_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imagine.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imagine_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2impl.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2impl_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2iosstyleimpl.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2iosstyleimpl_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2macosstyleimpl.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2macosstyleimpl_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2material.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2material_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universal.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universal_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickcontrolstestutilsprivate_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2quickimpl.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2quickimpl_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2utils.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2utils_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickeffects.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickeffects_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicklayouts.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicklayouts_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickparticles_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickshapes_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicktemplates2.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicktemplates2_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicktestutilsprivate_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicktimeline.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicktimeline_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicktimelineblendtrees.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quicktimelineblendtrees_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickvectorimage.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickvectorimage_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickvectorimagegenerator_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickwidgets.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_quickwidgets_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_shadertools.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_shadertools_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_spatialaudio.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_spatialaudio_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_sql.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_sql_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_svg.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_svg_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_svgwidgets.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_svgwidgets_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_testinternals_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_testlib.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_testlib_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_tools_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_uiplugin.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_uitools.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_uitools_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_widgets.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_widgets_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_xml.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_lib_xml_private.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwinbluetoothpermission.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwincalendarpermission.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwincamerapermission.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwincontactspermission.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwinlocationpermission.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/modules/qt_plugin_qdarwinmicrophonepermission.pri:
-../../../../Downloads/6.9.2/macos/mkspecs/features/qt_functions.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/qt_config.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/macx-clang/qmake.conf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/spec_post.prf:
+../../../6.9.2/macos/mkspecs/features/spec_pre.prf:
+../../../6.9.2/macos/mkspecs/features/device_config.prf:
+../../../6.9.2/macos/mkspecs/common/unix.conf:
+../../../6.9.2/macos/mkspecs/common/mac.conf:
+../../../6.9.2/macos/mkspecs/common/macx.conf:
+../../../6.9.2/macos/mkspecs/common/sanitize.conf:
+../../../6.9.2/macos/mkspecs/common/gcc-base.conf:
+../../../6.9.2/macos/mkspecs/common/gcc-base-mac.conf:
+../../../6.9.2/macos/mkspecs/common/clang.conf:
+../../../6.9.2/macos/mkspecs/common/clang-mac.conf:
+../../../6.9.2/macos/mkspecs/qconfig.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_ext_freetype.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_ext_libjpeg.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_ext_libpng.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_ext_openxr_loader.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_charts.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_charts_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_chartsqml.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_chartsqml_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_concurrent.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_concurrent_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_core.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_core_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_dbus.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_dbus_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_designer.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_designer_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_designercomponents_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_devicediscovery_support_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_example_icons_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_examples_asset_downloader_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_fb_support_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_ffmpegmediapluginimpl_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_freetype_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_gui.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_gui_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_harfbuzz_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_help.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_help_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_jpeg_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_labsanimation.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_labsanimation_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_labsfolderlistmodel.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_labsfolderlistmodel_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_labsplatform.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_labsplatform_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_labsqmlmodels.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_labsqmlmodels_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_labssettings.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_labssettings_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_labssharedimage.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_labssharedimage_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_labswavefrontmesh.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_labswavefrontmesh_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_linguist.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_multimedia.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_multimedia_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_multimediaquick_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_multimediatestlibprivate_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_multimediawidgets.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_multimediawidgets_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_network.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_network_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_opengl.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_opengl_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_openglwidgets.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_openglwidgets_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_packetprotocol_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_png_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_printsupport.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_printsupport_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qdoccatch_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qdoccatchconversions_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qdoccatchgenerators_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qml.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qml_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlassetdownloader.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlassetdownloader_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlcompiler.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlcompiler_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlcore.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlcore_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmldebug_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmldom_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlformat_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlintegration.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlintegration_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmllocalstorage.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmllocalstorage_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlls_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlmeta.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlmeta_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlmodels.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlmodels_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlnetwork.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlnetwork_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmltest.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmltest_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmltoolingsettings_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmltyperegistrar_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlworkerscript.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlworkerscript_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlxmllistmodel.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_qmlxmllistmodel_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3d.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3d_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetimport.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetimport_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetutils.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dassetutils_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3deffects.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3deffects_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dglslparser_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpers.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpers_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpersimpl.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dhelpersimpl_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3diblbaker.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3diblbaker_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticleeffects.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticleeffects_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticles.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dparticles_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3druntimerender.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3druntimerender_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dspatialaudio_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dutils.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dutils_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dxr.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick3dxr_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quick_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basic.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basic_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusion.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusion_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imagine.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imagine_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2impl.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2impl_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2iosstyleimpl.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2iosstyleimpl_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2macosstyleimpl.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2macosstyleimpl_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2material.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2material_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universal.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universal_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickcontrolstestutilsprivate_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2quickimpl.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2quickimpl_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2utils.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickdialogs2utils_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickeffects.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickeffects_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quicklayouts.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quicklayouts_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickparticles_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickshapes_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quicktemplates2.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quicktemplates2_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quicktestutilsprivate_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quicktimeline.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quicktimeline_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quicktimelineblendtrees.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quicktimelineblendtrees_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickvectorimage.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickvectorimage_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickvectorimagegenerator_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickwidgets.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_quickwidgets_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_shadertools.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_shadertools_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_spatialaudio.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_spatialaudio_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_sql.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_sql_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_svg.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_svg_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_svgwidgets.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_svgwidgets_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_testinternals_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_testlib.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_testlib_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_tools_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_uiplugin.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_uitools.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_uitools_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_widgets.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_widgets_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_xml.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_lib_xml_private.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_plugin_qdarwinbluetoothpermission.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_plugin_qdarwincalendarpermission.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_plugin_qdarwincamerapermission.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_plugin_qdarwincontactspermission.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_plugin_qdarwinlocationpermission.pri:
+../../../6.9.2/macos/mkspecs/modules/qt_plugin_qdarwinmicrophonepermission.pri:
+../../../6.9.2/macos/mkspecs/features/qt_functions.prf:
+../../../6.9.2/macos/mkspecs/features/qt_config.prf:
+../../../6.9.2/macos/mkspecs/macx-clang/qmake.conf:
+../../../6.9.2/macos/mkspecs/features/spec_post.prf:
 .qmake.stash:
-../../../../Downloads/6.9.2/macos/mkspecs/features/exclusive_builds.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/mac/sdk.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/toolchain.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/mac/toolchain.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/default_pre.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/mac/default_pre.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/resolve_config.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/default_post.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/mac/default_post.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/mac/objective_c.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/qml_debug.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/mac/mac.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/warn_on.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/permissions.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/qt.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/resources_functions.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/resources.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/moc.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/unix/opengl.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/uic.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/unix/thread.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/qmake_use.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/file_copies.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/mac/rez.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/mac/asset_catalogs.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/testcase_targets.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/exceptions.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/yacc.prf:
-../../../../Downloads/6.9.2/macos/mkspecs/features/lex.prf:
+../../../6.9.2/macos/mkspecs/features/exclusive_builds.prf:
+../../../6.9.2/macos/mkspecs/features/mac/sdk.prf:
+../../../6.9.2/macos/mkspecs/features/toolchain.prf:
+../../../6.9.2/macos/mkspecs/features/mac/toolchain.prf:
+../../../6.9.2/macos/mkspecs/features/default_pre.prf:
+../../../6.9.2/macos/mkspecs/features/mac/default_pre.prf:
+../../../6.9.2/macos/mkspecs/features/resolve_config.prf:
+../../../6.9.2/macos/mkspecs/features/default_post.prf:
+../../../6.9.2/macos/mkspecs/features/mac/default_post.prf:
+../../../6.9.2/macos/mkspecs/features/mac/objective_c.prf:
+../../../6.9.2/macos/mkspecs/features/qml_debug.prf:
+../../../6.9.2/macos/mkspecs/features/mac/mac.prf:
+../../../6.9.2/macos/mkspecs/features/warn_on.prf:
+../../../6.9.2/macos/mkspecs/features/permissions.prf:
+../../../6.9.2/macos/mkspecs/features/qt.prf:
+../../../6.9.2/macos/mkspecs/features/resources_functions.prf:
+../../../6.9.2/macos/mkspecs/features/resources.prf:
+../../../6.9.2/macos/mkspecs/features/moc.prf:
+../../../6.9.2/macos/mkspecs/features/unix/opengl.prf:
+../../../6.9.2/macos/mkspecs/features/uic.prf:
+../../../6.9.2/macos/mkspecs/features/unix/thread.prf:
+../../../6.9.2/macos/mkspecs/features/qmake_use.prf:
+../../../6.9.2/macos/mkspecs/features/file_copies.prf:
+../../../6.9.2/macos/mkspecs/features/mac/rez.prf:
+../../../6.9.2/macos/mkspecs/features/mac/asset_catalogs.prf:
+../../../6.9.2/macos/mkspecs/features/testcase_targets.prf:
+../../../6.9.2/macos/mkspecs/features/exceptions.prf:
+../../../6.9.2/macos/mkspecs/features/yacc.prf:
+../../../6.9.2/macos/mkspecs/features/lex.prf:
 ../../LoginForm.pro:
-../../../../Downloads/6.9.2/macos/lib/QtQuick.framework/Resources/QtQuick.prl:
-../../../../Downloads/6.9.2/macos/lib/QtOpenGL.framework/Resources/QtOpenGL.prl:
-../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Resources/QtWidgets.prl:
-../../../../Downloads/6.9.2/macos/lib/QtGui.framework/Resources/QtGui.prl:
-../../../../Downloads/6.9.2/macos/lib/QtQmlMeta.framework/Resources/QtQmlMeta.prl:
-../../../../Downloads/6.9.2/macos/lib/QtQmlModels.framework/Resources/QtQmlModels.prl:
-../../../../Downloads/6.9.2/macos/lib/QtQmlWorkerScript.framework/Resources/QtQmlWorkerScript.prl:
-../../../../Downloads/6.9.2/macos/lib/QtQml.framework/Resources/QtQml.prl:
-../../../../Downloads/6.9.2/macos/lib/QtNetwork.framework/Resources/QtNetwork.prl:
-../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Resources/QtCore.prl:
+../../../6.9.2/macos/lib/QtQuick.framework/Resources/QtQuick.prl:
+../../../6.9.2/macos/lib/QtCharts.framework/Resources/QtCharts.prl:
+../../../6.9.2/macos/lib/QtOpenGLWidgets.framework/Resources/QtOpenGLWidgets.prl:
+../../../6.9.2/macos/lib/QtOpenGL.framework/Resources/QtOpenGL.prl:
+../../../6.9.2/macos/lib/QtWidgets.framework/Resources/QtWidgets.prl:
+../../../6.9.2/macos/lib/QtGui.framework/Resources/QtGui.prl:
+../../../6.9.2/macos/lib/QtQmlMeta.framework/Resources/QtQmlMeta.prl:
+../../../6.9.2/macos/lib/QtQmlModels.framework/Resources/QtQmlModels.prl:
+../../../6.9.2/macos/lib/QtQmlWorkerScript.framework/Resources/QtQmlWorkerScript.prl:
+../../../6.9.2/macos/lib/QtQml.framework/Resources/QtQml.prl:
+../../../6.9.2/macos/lib/QtNetwork.framework/Resources/QtNetwork.prl:
+../../../6.9.2/macos/lib/QtCore.framework/Resources/QtCore.prl:
 qmake: FORCE
 	@$(QMAKE) -o Makefile ../../LoginForm.pro -spec macx-clang CONFIG+=debug CONFIG+=qml_debug
 
@@ -919,7 +935,7 @@ LoginForm.app/Contents/PkgInfo:
 LoginForm.app/Contents/Info.plist: 
 	@test -d LoginForm.app/Contents || mkdir -p LoginForm.app/Contents
 	@$(DEL_FILE) LoginForm.app/Contents/Info.plist
-	@set -o pipefail && plutil -convert xml1 -o - ../../../../Downloads/6.9.2/macos/mkspecs/macx-clang/Info.plist.app | sed -e "s,@SHORT_VERSION@,1.0,g" -e "s,\$${QMAKE_SHORT_VERSION},1.0,g" -e "s,@FULL_VERSION@,1.0.0,g" -e "s,\$${QMAKE_FULL_VERSION},1.0.0,g" -e "s,@TYPEINFO@,????,g" -e "s,\$${QMAKE_PKGINFO_TYPEINFO},????,g" -e "s,@BUNDLEIDENTIFIER@,CS.LoginForm,g" -e "s,\$${PRODUCT_BUNDLE_IDENTIFIER},CS.LoginForm,g" -e "s,\$${MACOSX_DEPLOYMENT_TARGET},12,g" -e "s,\$${IPHONEOS_DEPLOYMENT_TARGET},,g" -e "s,\$${TVOS_DEPLOYMENT_TARGET},,g" -e "s,\$${WATCHOS_DEPLOYMENT_TARGET},,g" -e "s,\$${IOS_LAUNCH_SCREEN},LaunchScreen,g" -e "s,@ICON@,,g" -e "s,\$${ASSETCATALOG_COMPILER_APPICON_NAME},,g" -e "s,@EXECUTABLE@,LoginForm,g" -e "s,@LIBRARY@,LoginForm,g" -e "s,\$${EXECUTABLE_NAME},LoginForm,g" -e "s,@TYPEINFO@,????,g" -e "s,\$${QMAKE_PKGINFO_TYPEINFO},????,g" >LoginForm.app/Contents/Info.plist
+	@set -o pipefail && plutil -convert xml1 -o - ../../../6.9.2/macos/mkspecs/macx-clang/Info.plist.app | sed -e "s,@SHORT_VERSION@,1.0,g" -e "s,\$${QMAKE_SHORT_VERSION},1.0,g" -e "s,@FULL_VERSION@,1.0.0,g" -e "s,\$${QMAKE_FULL_VERSION},1.0.0,g" -e "s,@TYPEINFO@,????,g" -e "s,\$${QMAKE_PKGINFO_TYPEINFO},????,g" -e "s,@BUNDLEIDENTIFIER@,CS.LoginForm,g" -e "s,\$${PRODUCT_BUNDLE_IDENTIFIER},CS.LoginForm,g" -e "s,\$${MACOSX_DEPLOYMENT_TARGET},12,g" -e "s,\$${IPHONEOS_DEPLOYMENT_TARGET},,g" -e "s,\$${TVOS_DEPLOYMENT_TARGET},,g" -e "s,\$${WATCHOS_DEPLOYMENT_TARGET},,g" -e "s,\$${IOS_LAUNCH_SCREEN},LaunchScreen,g" -e "s,@ICON@,,g" -e "s,\$${ASSETCATALOG_COMPILER_APPICON_NAME},,g" -e "s,@EXECUTABLE@,LoginForm,g" -e "s,@LIBRARY@,LoginForm,g" -e "s,\$${EXECUTABLE_NAME},LoginForm,g" -e "s,@TYPEINFO@,????,g" -e "s,\$${QMAKE_PKGINFO_TYPEINFO},????,g" >LoginForm.app/Contents/Info.plist
 
 all: Makefile \
 		LoginForm.app/Contents/PkgInfo \
@@ -931,8 +947,8 @@ dist: distdir FORCE
 distdir: FORCE
 	@test -d $(DISTDIR) || mkdir -p $(DISTDIR)
 	$(COPY_FILE) --parents $(DIST) $(DISTDIR)/
-	$(COPY_FILE) --parents ../../adminclass.h ../../adminpage.h ../../appointmentpage.h ../../billingpage.h ../../doctorclass.h ../../doctorpage.h ../../hospitalsystem.h ../../loginform.h ../../patientrecords.h ../../receptionistclass.h ../../receptionistpage.h ../../userclass.h $(DISTDIR)/
-	$(COPY_FILE) --parents ../../adminclass.cpp ../../adminpage.cpp ../../appointmentpage.cpp ../../billingpage.cpp ../../doctorclass.cpp ../../doctorpage.cpp ../../hospitalsystem.cpp ../../main.cpp ../../loginform.cpp ../../patientrecords.cpp ../../receptionistclass.cpp ../../receptionistpage.cpp ../../userclass.cpp $(DISTDIR)/
+	$(COPY_FILE) --parents ../../adminclass.h ../../adminpage.h ../../appointmentmanager.h ../../appointmentpage.h ../../billingmanager.h ../../billingpage.h ../../doctorclass.h ../../doctorpage.h ../../hospitalsystem.h ../../loginform.h ../../patientmanager.h ../../patientrecords.h ../../receptionistclass.h ../../receptionistpage.h ../../userclass.h $(DISTDIR)/
+	$(COPY_FILE) --parents ../../adminclass.cpp ../../adminpage.cpp ../../appointmentmanager.cpp ../../appointmentpage.cpp ../../billingmanager.cpp ../../billingpage.cpp ../../doctorclass.cpp ../../doctorpage.cpp ../../hospitalsystem.cpp ../../main.cpp ../../loginform.cpp ../../patientmanager.cpp ../../patientrecords.cpp ../../receptionistclass.cpp ../../receptionistpage.cpp ../../userclass.cpp $(DISTDIR)/
 	$(COPY_FILE) --parents ../../adminpage.ui ../../appointmentpage.ui ../../billingpage.ui ../../doctorpage.ui ../../loginform.ui ../../patientrecords.ui ../../receptionistpage.ui $(DISTDIR)/
 
 
@@ -966,80 +982,121 @@ compiler_moc_header_make_all: moc_adminpage.cpp moc_appointmentpage.cpp moc_bill
 compiler_moc_header_clean:
 	-$(DEL_FILE) moc_adminpage.cpp moc_appointmentpage.cpp moc_billingpage.cpp moc_doctorpage.cpp moc_loginform.cpp moc_patientrecords.cpp moc_receptionistpage.cpp
 moc_adminpage.cpp: ../../adminpage.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QWidget \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qwidget.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QString \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
-		../../../../Downloads/6.9.2/macos/libexec/moc
-	/Users/omarwael/Downloads/6.9.2/macos/libexec/moc $(DEFINES) -D__APPLE__ -D__GNUC__=4 -D__APPLE_CC__ -D__cplusplus=201402L -D__APPLE_CC__=6000 -D__clang__ -D__clang_major__=17 -D__clang_minor__=0 -D__clang_patchlevel__=0 -D__GNUC__=4 -D__GNUC_MINOR__=2 -D__GNUC_PATCHLEVEL__=1 -I/Users/omarwael/Downloads/6.9.2/macos/mkspecs/macx-clang -I'/Users/omarwael/Desktop/cs_lap_hospital 2.07.20 AM' -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQuick.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtOpenGL.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtGui.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlMeta.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlModels.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlWorkerScript.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQml.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/include -I/Users/omarwael/Downloads/6.9.2/macos/include/QtQmlIntegration -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtNetwork.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtCore.framework/Headers -I. -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -I/Library/Developer/CommandLineTools/usr/lib/clang/17/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -I/Library/Developer/CommandLineTools/usr/include -F/Users/omarwael/Downloads/6.9.2/macos/lib ../../adminpage.h -o moc_adminpage.cpp
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QWidget \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qwidget.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h \
+		../../../6.9.2/macos/libexec/moc
+	/Users/omarwael/Downloads/6.9.2/macos/libexec/moc $(DEFINES) -D__APPLE__ -D__GNUC__=4 -D__APPLE_CC__ -D__cplusplus=201402L -D__APPLE_CC__=6000 -D__clang__ -D__clang_major__=17 -D__clang_minor__=0 -D__clang_patchlevel__=0 -D__GNUC__=4 -D__GNUC_MINOR__=2 -D__GNUC_PATCHLEVEL__=1 -I/Users/omarwael/Downloads/6.9.2/macos/mkspecs/macx-clang -I/Users/omarwael/Downloads/Final -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQuick.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtCharts.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtOpenGLWidgets.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtOpenGL.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtGui.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlMeta.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlModels.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlWorkerScript.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQml.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/include -I/Users/omarwael/Downloads/6.9.2/macos/include/QtQmlIntegration -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtNetwork.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtCore.framework/Headers -I. -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -I/Library/Developer/CommandLineTools/usr/lib/clang/17/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -I/Library/Developer/CommandLineTools/usr/include -F/Users/omarwael/Downloads/6.9.2/macos/lib ../../adminpage.h -o moc_adminpage.cpp
 
 moc_appointmentpage.cpp: ../../appointmentpage.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h \
-		../../../../Downloads/6.9.2/macos/libexec/moc
-	/Users/omarwael/Downloads/6.9.2/macos/libexec/moc $(DEFINES) -D__APPLE__ -D__GNUC__=4 -D__APPLE_CC__ -D__cplusplus=201402L -D__APPLE_CC__=6000 -D__clang__ -D__clang_major__=17 -D__clang_minor__=0 -D__clang_patchlevel__=0 -D__GNUC__=4 -D__GNUC_MINOR__=2 -D__GNUC_PATCHLEVEL__=1 -I/Users/omarwael/Downloads/6.9.2/macos/mkspecs/macx-clang -I'/Users/omarwael/Desktop/cs_lap_hospital 2.07.20 AM' -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQuick.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtOpenGL.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtGui.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlMeta.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlModels.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlWorkerScript.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQml.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/include -I/Users/omarwael/Downloads/6.9.2/macos/include/QtQmlIntegration -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtNetwork.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtCore.framework/Headers -I. -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -I/Library/Developer/CommandLineTools/usr/lib/clang/17/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -I/Library/Developer/CommandLineTools/usr/include -F/Users/omarwael/Downloads/6.9.2/macos/lib ../../appointmentpage.h -o moc_appointmentpage.cpp
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h \
+		../../appointmentmanager.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QList \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qlist.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QFile \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QCoreApplication \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qcoreapplication.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDir \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdir.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QTableWidgetItem \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qtablewidget.h \
+		../../../6.9.2/macos/libexec/moc
+	/Users/omarwael/Downloads/6.9.2/macos/libexec/moc $(DEFINES) -D__APPLE__ -D__GNUC__=4 -D__APPLE_CC__ -D__cplusplus=201402L -D__APPLE_CC__=6000 -D__clang__ -D__clang_major__=17 -D__clang_minor__=0 -D__clang_patchlevel__=0 -D__GNUC__=4 -D__GNUC_MINOR__=2 -D__GNUC_PATCHLEVEL__=1 -I/Users/omarwael/Downloads/6.9.2/macos/mkspecs/macx-clang -I/Users/omarwael/Downloads/Final -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQuick.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtCharts.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtOpenGLWidgets.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtOpenGL.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtGui.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlMeta.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlModels.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlWorkerScript.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQml.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/include -I/Users/omarwael/Downloads/6.9.2/macos/include/QtQmlIntegration -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtNetwork.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtCore.framework/Headers -I. -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -I/Library/Developer/CommandLineTools/usr/lib/clang/17/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -I/Library/Developer/CommandLineTools/usr/include -F/Users/omarwael/Downloads/6.9.2/macos/lib ../../appointmentpage.h -o moc_appointmentpage.cpp
 
 moc_billingpage.cpp: ../../billingpage.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QWidget \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qwidget.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QTableWidget \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qtablewidget.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QPushButton \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qpushbutton.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QLineEdit \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qlineedit.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QComboBox \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qcombobox.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QLabel \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qlabel.h \
-		../../../../Downloads/6.9.2/macos/libexec/moc
-	/Users/omarwael/Downloads/6.9.2/macos/libexec/moc $(DEFINES) -D__APPLE__ -D__GNUC__=4 -D__APPLE_CC__ -D__cplusplus=201402L -D__APPLE_CC__=6000 -D__clang__ -D__clang_major__=17 -D__clang_minor__=0 -D__clang_patchlevel__=0 -D__GNUC__=4 -D__GNUC_MINOR__=2 -D__GNUC_PATCHLEVEL__=1 -I/Users/omarwael/Downloads/6.9.2/macos/mkspecs/macx-clang -I'/Users/omarwael/Desktop/cs_lap_hospital 2.07.20 AM' -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQuick.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtOpenGL.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtGui.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlMeta.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlModels.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlWorkerScript.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQml.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/include -I/Users/omarwael/Downloads/6.9.2/macos/include/QtQmlIntegration -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtNetwork.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtCore.framework/Headers -I. -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -I/Library/Developer/CommandLineTools/usr/lib/clang/17/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -I/Library/Developer/CommandLineTools/usr/include -F/Users/omarwael/Downloads/6.9.2/macos/lib ../../billingpage.h -o moc_billingpage.cpp
+		../../billingmanager.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QList \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qlist.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QPair \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qpair.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QCoreApplication \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qcoreapplication.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QFile \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QMap \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qmap.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDateTime \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdatetime.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDir \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdir.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h \
+		../../../6.9.2/macos/libexec/moc
+	/Users/omarwael/Downloads/6.9.2/macos/libexec/moc $(DEFINES) -D__APPLE__ -D__GNUC__=4 -D__APPLE_CC__ -D__cplusplus=201402L -D__APPLE_CC__=6000 -D__clang__ -D__clang_major__=17 -D__clang_minor__=0 -D__clang_patchlevel__=0 -D__GNUC__=4 -D__GNUC_MINOR__=2 -D__GNUC_PATCHLEVEL__=1 -I/Users/omarwael/Downloads/6.9.2/macos/mkspecs/macx-clang -I/Users/omarwael/Downloads/Final -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQuick.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtCharts.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtOpenGLWidgets.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtOpenGL.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtGui.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlMeta.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlModels.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlWorkerScript.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQml.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/include -I/Users/omarwael/Downloads/6.9.2/macos/include/QtQmlIntegration -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtNetwork.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtCore.framework/Headers -I. -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -I/Library/Developer/CommandLineTools/usr/lib/clang/17/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -I/Library/Developer/CommandLineTools/usr/include -F/Users/omarwael/Downloads/6.9.2/macos/lib ../../billingpage.h -o moc_billingpage.cpp
 
 moc_doctorpage.cpp: ../../doctorpage.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QString \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
-		../../../../Downloads/6.9.2/macos/libexec/moc
-	/Users/omarwael/Downloads/6.9.2/macos/libexec/moc $(DEFINES) -D__APPLE__ -D__GNUC__=4 -D__APPLE_CC__ -D__cplusplus=201402L -D__APPLE_CC__=6000 -D__clang__ -D__clang_major__=17 -D__clang_minor__=0 -D__clang_patchlevel__=0 -D__GNUC__=4 -D__GNUC_MINOR__=2 -D__GNUC_PATCHLEVEL__=1 -I/Users/omarwael/Downloads/6.9.2/macos/mkspecs/macx-clang -I'/Users/omarwael/Desktop/cs_lap_hospital 2.07.20 AM' -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQuick.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtOpenGL.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtGui.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlMeta.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlModels.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlWorkerScript.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQml.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/include -I/Users/omarwael/Downloads/6.9.2/macos/include/QtQmlIntegration -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtNetwork.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtCore.framework/Headers -I. -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -I/Library/Developer/CommandLineTools/usr/lib/clang/17/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -I/Library/Developer/CommandLineTools/usr/include -F/Users/omarwael/Downloads/6.9.2/macos/lib ../../doctorpage.h -o moc_doctorpage.cpp
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/libexec/moc
+	/Users/omarwael/Downloads/6.9.2/macos/libexec/moc $(DEFINES) -D__APPLE__ -D__GNUC__=4 -D__APPLE_CC__ -D__cplusplus=201402L -D__APPLE_CC__=6000 -D__clang__ -D__clang_major__=17 -D__clang_minor__=0 -D__clang_patchlevel__=0 -D__GNUC__=4 -D__GNUC_MINOR__=2 -D__GNUC_PATCHLEVEL__=1 -I/Users/omarwael/Downloads/6.9.2/macos/mkspecs/macx-clang -I/Users/omarwael/Downloads/Final -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQuick.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtCharts.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtOpenGLWidgets.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtOpenGL.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtGui.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlMeta.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlModels.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlWorkerScript.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQml.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/include -I/Users/omarwael/Downloads/6.9.2/macos/include/QtQmlIntegration -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtNetwork.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtCore.framework/Headers -I. -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -I/Library/Developer/CommandLineTools/usr/lib/clang/17/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -I/Library/Developer/CommandLineTools/usr/include -F/Users/omarwael/Downloads/6.9.2/macos/lib ../../doctorpage.h -o moc_doctorpage.cpp
 
 moc_loginform.cpp: ../../loginform.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QMainWindow \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qmainwindow.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QFile \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QMessageBox \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qmessagebox.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QMap \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qmap.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QPair \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qpair.h \
-		../../../../Downloads/6.9.2/macos/libexec/moc
-	/Users/omarwael/Downloads/6.9.2/macos/libexec/moc $(DEFINES) -D__APPLE__ -D__GNUC__=4 -D__APPLE_CC__ -D__cplusplus=201402L -D__APPLE_CC__=6000 -D__clang__ -D__clang_major__=17 -D__clang_minor__=0 -D__clang_patchlevel__=0 -D__GNUC__=4 -D__GNUC_MINOR__=2 -D__GNUC_PATCHLEVEL__=1 -I/Users/omarwael/Downloads/6.9.2/macos/mkspecs/macx-clang -I'/Users/omarwael/Desktop/cs_lap_hospital 2.07.20 AM' -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQuick.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtOpenGL.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtGui.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlMeta.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlModels.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlWorkerScript.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQml.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/include -I/Users/omarwael/Downloads/6.9.2/macos/include/QtQmlIntegration -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtNetwork.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtCore.framework/Headers -I. -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -I/Library/Developer/CommandLineTools/usr/lib/clang/17/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -I/Library/Developer/CommandLineTools/usr/include -F/Users/omarwael/Downloads/6.9.2/macos/lib ../../loginform.h -o moc_loginform.cpp
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QMainWindow \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qmainwindow.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QFile \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QMessageBox \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qmessagebox.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QMap \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qmap.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QPair \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qpair.h \
+		../../../6.9.2/macos/libexec/moc
+	/Users/omarwael/Downloads/6.9.2/macos/libexec/moc $(DEFINES) -D__APPLE__ -D__GNUC__=4 -D__APPLE_CC__ -D__cplusplus=201402L -D__APPLE_CC__=6000 -D__clang__ -D__clang_major__=17 -D__clang_minor__=0 -D__clang_patchlevel__=0 -D__GNUC__=4 -D__GNUC_MINOR__=2 -D__GNUC_PATCHLEVEL__=1 -I/Users/omarwael/Downloads/6.9.2/macos/mkspecs/macx-clang -I/Users/omarwael/Downloads/Final -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQuick.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtCharts.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtOpenGLWidgets.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtOpenGL.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtGui.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlMeta.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlModels.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlWorkerScript.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQml.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/include -I/Users/omarwael/Downloads/6.9.2/macos/include/QtQmlIntegration -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtNetwork.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtCore.framework/Headers -I. -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -I/Library/Developer/CommandLineTools/usr/lib/clang/17/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -I/Library/Developer/CommandLineTools/usr/include -F/Users/omarwael/Downloads/6.9.2/macos/lib ../../loginform.h -o moc_loginform.cpp
 
 moc_patientrecords.cpp: ../../patientrecords.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QWidget \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qwidget.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QTableWidget \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qtablewidget.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QLineEdit \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qlineedit.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QPushButton \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qpushbutton.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QLabel \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qlabel.h \
-		../../../../Downloads/6.9.2/macos/libexec/moc
-	/Users/omarwael/Downloads/6.9.2/macos/libexec/moc $(DEFINES) -D__APPLE__ -D__GNUC__=4 -D__APPLE_CC__ -D__cplusplus=201402L -D__APPLE_CC__=6000 -D__clang__ -D__clang_major__=17 -D__clang_minor__=0 -D__clang_patchlevel__=0 -D__GNUC__=4 -D__GNUC_MINOR__=2 -D__GNUC_PATCHLEVEL__=1 -I/Users/omarwael/Downloads/6.9.2/macos/mkspecs/macx-clang -I'/Users/omarwael/Desktop/cs_lap_hospital 2.07.20 AM' -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQuick.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtOpenGL.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtGui.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlMeta.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlModels.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlWorkerScript.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQml.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/include -I/Users/omarwael/Downloads/6.9.2/macos/include/QtQmlIntegration -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtNetwork.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtCore.framework/Headers -I. -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -I/Library/Developer/CommandLineTools/usr/lib/clang/17/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -I/Library/Developer/CommandLineTools/usr/include -F/Users/omarwael/Downloads/6.9.2/macos/lib ../../patientrecords.h -o moc_patientrecords.cpp
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QWidget \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qwidget.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QTableWidget \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qtablewidget.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QLineEdit \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qlineedit.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QPushButton \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qpushbutton.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QLabel \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qlabel.h \
+		../../patientmanager.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QList \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qlist.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QFile \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QCoreApplication \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qcoreapplication.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDir \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdir.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QStack \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstack.h \
+		../../../6.9.2/macos/libexec/moc
+	/Users/omarwael/Downloads/6.9.2/macos/libexec/moc $(DEFINES) -D__APPLE__ -D__GNUC__=4 -D__APPLE_CC__ -D__cplusplus=201402L -D__APPLE_CC__=6000 -D__clang__ -D__clang_major__=17 -D__clang_minor__=0 -D__clang_patchlevel__=0 -D__GNUC__=4 -D__GNUC_MINOR__=2 -D__GNUC_PATCHLEVEL__=1 -I/Users/omarwael/Downloads/6.9.2/macos/mkspecs/macx-clang -I/Users/omarwael/Downloads/Final -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQuick.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtCharts.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtOpenGLWidgets.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtOpenGL.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtGui.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlMeta.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlModels.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlWorkerScript.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQml.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/include -I/Users/omarwael/Downloads/6.9.2/macos/include/QtQmlIntegration -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtNetwork.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtCore.framework/Headers -I. -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -I/Library/Developer/CommandLineTools/usr/lib/clang/17/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -I/Library/Developer/CommandLineTools/usr/include -F/Users/omarwael/Downloads/6.9.2/macos/lib ../../patientrecords.h -o moc_patientrecords.cpp
 
 moc_receptionistpage.cpp: ../../receptionistpage.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QString \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
-		../../../../Downloads/6.9.2/macos/libexec/moc
-	/Users/omarwael/Downloads/6.9.2/macos/libexec/moc $(DEFINES) -D__APPLE__ -D__GNUC__=4 -D__APPLE_CC__ -D__cplusplus=201402L -D__APPLE_CC__=6000 -D__clang__ -D__clang_major__=17 -D__clang_minor__=0 -D__clang_patchlevel__=0 -D__GNUC__=4 -D__GNUC_MINOR__=2 -D__GNUC_PATCHLEVEL__=1 -I/Users/omarwael/Downloads/6.9.2/macos/mkspecs/macx-clang -I'/Users/omarwael/Desktop/cs_lap_hospital 2.07.20 AM' -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQuick.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtOpenGL.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtGui.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlMeta.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlModels.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlWorkerScript.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQml.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/include -I/Users/omarwael/Downloads/6.9.2/macos/include/QtQmlIntegration -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtNetwork.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtCore.framework/Headers -I. -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -I/Library/Developer/CommandLineTools/usr/lib/clang/17/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -I/Library/Developer/CommandLineTools/usr/include -F/Users/omarwael/Downloads/6.9.2/macos/lib ../../receptionistpage.h -o moc_receptionistpage.cpp
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/libexec/moc
+	/Users/omarwael/Downloads/6.9.2/macos/libexec/moc $(DEFINES) -D__APPLE__ -D__GNUC__=4 -D__APPLE_CC__ -D__cplusplus=201402L -D__APPLE_CC__=6000 -D__clang__ -D__clang_major__=17 -D__clang_minor__=0 -D__clang_patchlevel__=0 -D__GNUC__=4 -D__GNUC_MINOR__=2 -D__GNUC_PATCHLEVEL__=1 -I/Users/omarwael/Downloads/6.9.2/macos/mkspecs/macx-clang -I/Users/omarwael/Downloads/Final -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQuick.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtCharts.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtOpenGLWidgets.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtOpenGL.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtGui.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlMeta.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlModels.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQmlWorkerScript.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtQml.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/include -I/Users/omarwael/Downloads/6.9.2/macos/include/QtQmlIntegration -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtNetwork.framework/Headers -I/Users/omarwael/Downloads/6.9.2/macos/lib/QtCore.framework/Headers -I. -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -I/Library/Developer/CommandLineTools/usr/lib/clang/17/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -I/Library/Developer/CommandLineTools/usr/include -F/Users/omarwael/Downloads/6.9.2/macos/lib ../../receptionistpage.h -o moc_receptionistpage.cpp
 
 compiler_moc_objc_header_make_all:
 compiler_moc_objc_header_clean:
@@ -1049,31 +1106,31 @@ compiler_uic_make_all: ui_adminpage.h ui_appointmentpage.h ui_billingpage.h ui_d
 compiler_uic_clean:
 	-$(DEL_FILE) ui_adminpage.h ui_appointmentpage.h ui_billingpage.h ui_doctorpage.h ui_loginform.h ui_patientrecords.h ui_receptionistpage.h
 ui_adminpage.h: ../../adminpage.ui \
-		../../../../Downloads/6.9.2/macos/libexec/uic
+		../../../6.9.2/macos/libexec/uic
 	/Users/omarwael/Downloads/6.9.2/macos/libexec/uic ../../adminpage.ui -o ui_adminpage.h
 
 ui_appointmentpage.h: ../../appointmentpage.ui \
-		../../../../Downloads/6.9.2/macos/libexec/uic
+		../../../6.9.2/macos/libexec/uic
 	/Users/omarwael/Downloads/6.9.2/macos/libexec/uic ../../appointmentpage.ui -o ui_appointmentpage.h
 
 ui_billingpage.h: ../../billingpage.ui \
-		../../../../Downloads/6.9.2/macos/libexec/uic
+		../../../6.9.2/macos/libexec/uic
 	/Users/omarwael/Downloads/6.9.2/macos/libexec/uic ../../billingpage.ui -o ui_billingpage.h
 
 ui_doctorpage.h: ../../doctorpage.ui \
-		../../../../Downloads/6.9.2/macos/libexec/uic
+		../../../6.9.2/macos/libexec/uic
 	/Users/omarwael/Downloads/6.9.2/macos/libexec/uic ../../doctorpage.ui -o ui_doctorpage.h
 
 ui_loginform.h: ../../loginform.ui \
-		../../../../Downloads/6.9.2/macos/libexec/uic
+		../../../6.9.2/macos/libexec/uic
 	/Users/omarwael/Downloads/6.9.2/macos/libexec/uic ../../loginform.ui -o ui_loginform.h
 
 ui_patientrecords.h: ../../patientrecords.ui \
-		../../../../Downloads/6.9.2/macos/libexec/uic
+		../../../6.9.2/macos/libexec/uic
 	/Users/omarwael/Downloads/6.9.2/macos/libexec/uic ../../patientrecords.ui -o ui_patientrecords.h
 
 ui_receptionistpage.h: ../../receptionistpage.ui \
-		../../../../Downloads/6.9.2/macos/libexec/uic
+		../../../6.9.2/macos/libexec/uic
 	/Users/omarwael/Downloads/6.9.2/macos/libexec/uic ../../receptionistpage.ui -o ui_receptionistpage.h
 
 compiler_rez_source_make_all:
@@ -1090,154 +1147,319 @@ compiler_clean: compiler_moc_header_clean compiler_uic_clean
 
 adminclass.o: ../../adminclass.cpp ../../adminclass.h \
 		../../userclass.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QString \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
 		../../adminpage.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QWidget \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qwidget.h
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QWidget \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qwidget.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o adminclass.o ../../adminclass.cpp
 
 adminpage.o: ../../adminpage.cpp ../../adminpage.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QWidget \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qwidget.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QString \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QWidget \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qwidget.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h \
 		ui_adminpage.h \
 		../../hospitalsystem.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QMap \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qmap.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QPair \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qpair.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QMap \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qmap.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QPair \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qpair.h \
 		../../userclass.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QTableWidgetItem \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qtablewidget.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QMessageBox \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qmessagebox.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QHeaderView \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qheaderview.h
+		../../patientrecords.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QTableWidget \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qtablewidget.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QLineEdit \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qlineedit.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QPushButton \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qpushbutton.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QLabel \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qlabel.h \
+		../../patientmanager.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QList \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qlist.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QFile \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QCoreApplication \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qcoreapplication.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDir \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdir.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QStack \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstack.h \
+		../../billingpage.h \
+		../../billingmanager.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDateTime \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdatetime.h \
+		../../appointmentpage.h \
+		../../appointmentmanager.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QTableWidgetItem \
+		../../loginform.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QMainWindow \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qmainwindow.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QMessageBox \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qmessagebox.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QHeaderView \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qheaderview.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o adminpage.o ../../adminpage.cpp
 
+appointmentmanager.o: ../../appointmentmanager.cpp ../../appointmentmanager.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QList \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qlist.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QFile \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QCoreApplication \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qcoreapplication.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDir \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdir.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QStandardPaths \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstandardpaths.h
+	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o appointmentmanager.o ../../appointmentmanager.cpp
+
 appointmentpage.o: ../../appointmentpage.cpp ../../appointmentpage.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h \
-		ui_appointmentpage.h
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h \
+		../../appointmentmanager.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QList \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qlist.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QFile \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QCoreApplication \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qcoreapplication.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDir \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdir.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QTableWidgetItem \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qtablewidget.h \
+		ui_appointmentpage.h \
+		../../patientrecords.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QWidget \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qwidget.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QTableWidget \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QLineEdit \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qlineedit.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QPushButton \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qpushbutton.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QLabel \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qlabel.h \
+		../../patientmanager.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QStack \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstack.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QMessageBox \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qmessagebox.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o appointmentpage.o ../../appointmentpage.cpp
 
+billingmanager.o: ../../billingmanager.cpp ../../billingmanager.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QList \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qlist.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QPair \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qpair.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QCoreApplication \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qcoreapplication.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QFile \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QMap \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qmap.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDateTime \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdatetime.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDir \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdir.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QStandardPaths \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstandardpaths.h
+	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o billingmanager.o ../../billingmanager.cpp
+
 billingpage.o: ../../billingpage.cpp ../../billingpage.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QWidget \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qwidget.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QTableWidget \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qtablewidget.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QPushButton \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qpushbutton.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QLineEdit \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qlineedit.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QComboBox \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qcombobox.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QLabel \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qlabel.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QFile \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QMessageBox \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qmessagebox.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QCoreApplication \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qcoreapplication.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QHeaderView \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qheaderview.h
+		../../billingmanager.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QList \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qlist.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QPair \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qpair.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QCoreApplication \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qcoreapplication.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QFile \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QMap \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qmap.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDateTime \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdatetime.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDir \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdir.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h \
+		ui_billingpage.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QMessageBox \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qmessagebox.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QHeaderView \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qheaderview.h \
+		../../../6.9.2/macos/lib/QtGui.framework/Headers/QPainter \
+		../../../6.9.2/macos/lib/QtGui.framework/Headers/qpainter.h \
+		../../../6.9.2/macos/lib/QtCharts.framework/Headers/QChart \
+		../../../6.9.2/macos/lib/QtCharts.framework/Headers/qchart.h \
+		../../../6.9.2/macos/lib/QtCharts.framework/Headers/QBarCategoryAxis \
+		../../../6.9.2/macos/lib/QtCharts.framework/Headers/qbarcategoryaxis.h \
+		../../../6.9.2/macos/lib/QtCharts.framework/Headers/QValueAxis \
+		../../../6.9.2/macos/lib/QtCharts.framework/Headers/qvalueaxis.h \
+		../../../6.9.2/macos/lib/QtCharts.framework/Headers/QChartView \
+		../../../6.9.2/macos/lib/QtCharts.framework/Headers/qchartview.h \
+		../../../6.9.2/macos/lib/QtCharts.framework/Headers/QBarSet \
+		../../../6.9.2/macos/lib/QtCharts.framework/Headers/qbarset.h \
+		../../../6.9.2/macos/lib/QtCharts.framework/Headers/QBarSeries \
+		../../../6.9.2/macos/lib/QtCharts.framework/Headers/qbarseries.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QVBoxLayout \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qboxlayout.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o billingpage.o ../../billingpage.cpp
 
 doctorclass.o: ../../doctorclass.cpp ../../doctorclass.h \
 		../../userclass.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QString \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
 		../../doctorpage.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o doctorclass.o ../../doctorclass.cpp
 
 doctorpage.o: ../../doctorpage.cpp ../../doctorpage.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QString \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
 		ui_doctorpage.h \
-		../../appointmentpage.h
+		../../appointmentpage.h \
+		../../appointmentmanager.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QList \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qlist.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QFile \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QCoreApplication \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qcoreapplication.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDir \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdir.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QTableWidgetItem \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qtablewidget.h \
+		../../patientrecords.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QWidget \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qwidget.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QTableWidget \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QLineEdit \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qlineedit.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QPushButton \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qpushbutton.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QLabel \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qlabel.h \
+		../../patientmanager.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QStack \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstack.h \
+		../../billingpage.h \
+		../../billingmanager.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QPair \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qpair.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QMap \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qmap.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDateTime \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdatetime.h \
+		../../loginform.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QMainWindow \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qmainwindow.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QMessageBox \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qmessagebox.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o doctorpage.o ../../doctorpage.cpp
 
 hospitalsystem.o: ../../hospitalsystem.cpp ../../hospitalsystem.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QMap \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qmap.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QString \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QPair \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qpair.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QMap \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qmap.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QPair \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qpair.h \
 		../../userclass.h \
 		../../adminclass.h \
 		../../doctorclass.h \
 		../../receptionistclass.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QFile \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QDir \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qdir.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QCoreApplication \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qcoreapplication.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QDebug \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qdebug.h
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QFile \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDir \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdir.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QCoreApplication \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qcoreapplication.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDebug \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdebug.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QStandardPaths \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstandardpaths.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o hospitalsystem.o ../../hospitalsystem.cpp
 
 main.o: ../../main.cpp ../../loginform.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QMainWindow \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qmainwindow.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QFile \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QMessageBox \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qmessagebox.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QMap \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qmap.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QPair \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qpair.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QApplication \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qapplication.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QMainWindow \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qmainwindow.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QFile \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QMessageBox \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qmessagebox.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QMap \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qmap.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QPair \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qpair.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QApplication \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qapplication.h \
 		../../hospitalsystem.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QString \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
 		../../userclass.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o main.o ../../main.cpp
 
 loginform.o: ../../loginform.cpp ../../loginform.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QMainWindow \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qmainwindow.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QFile \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QMessageBox \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qmessagebox.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QMap \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qmap.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QPair \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qpair.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QMainWindow \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qmainwindow.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QFile \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QMessageBox \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qmessagebox.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QMap \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qmap.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QPair \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qpair.h \
 		ui_loginform.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QDir \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qdir.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QCoreApplication \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qcoreapplication.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QDebug \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qdebug.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDir \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdir.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QCoreApplication \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qcoreapplication.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDebug \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdebug.h \
 		../../adminpage.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QWidget \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qwidget.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QString \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QWidget \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qwidget.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h \
 		../../doctorpage.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h \
 		../../receptionistpage.h \
 		../../hospitalsystem.h \
 		../../userclass.h \
@@ -1246,52 +1468,117 @@ loginform.o: ../../loginform.cpp ../../loginform.h \
 		../../receptionistclass.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o loginform.o ../../loginform.cpp
 
+patientmanager.o: ../../patientmanager.cpp ../../patientmanager.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QList \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qlist.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QFile \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QCoreApplication \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qcoreapplication.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDir \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdir.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QStack \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstack.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QStandardPaths \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstandardpaths.h
+	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o patientmanager.o ../../patientmanager.cpp
+
 patientrecords.o: ../../patientrecords.cpp ../../patientrecords.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QWidget \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qwidget.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QTableWidget \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qtablewidget.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QLineEdit \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qlineedit.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QPushButton \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qpushbutton.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QLabel \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qlabel.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QVBoxLayout \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qboxlayout.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QHBoxLayout \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QFile \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QMessageBox \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qmessagebox.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QCoreApplication \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qcoreapplication.h
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QWidget \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qwidget.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QTableWidget \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qtablewidget.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QLineEdit \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qlineedit.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QPushButton \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qpushbutton.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QLabel \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qlabel.h \
+		../../patientmanager.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QList \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qlist.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QFile \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QCoreApplication \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qcoreapplication.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDir \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdir.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QStack \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstack.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QInputDialog \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qinputdialog.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QMessageBox \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qmessagebox.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QHBoxLayout \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qboxlayout.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QVBoxLayout \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QHeaderView \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qheaderview.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o patientrecords.o ../../patientrecords.cpp
 
 receptionistclass.o: ../../receptionistclass.cpp ../../receptionistclass.h \
 		../../userclass.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QString \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
 		../../receptionistpage.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o receptionistclass.o ../../receptionistclass.cpp
 
 receptionistpage.o: ../../receptionistpage.cpp ../../receptionistpage.h \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
-		../../../../Downloads/6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QString \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
-		ui_receptionistpage.h
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QDialog \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qdialog.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h \
+		ui_receptionistpage.h \
+		../../patientrecords.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QWidget \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qwidget.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QTableWidget \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qtablewidget.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QLineEdit \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qlineedit.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QPushButton \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qpushbutton.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QLabel \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/qlabel.h \
+		../../patientmanager.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QList \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qlist.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QFile \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qfile.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QTextStream \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qtextstream.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QCoreApplication \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qcoreapplication.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDir \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdir.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QStack \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstack.h \
+		../../billingpage.h \
+		../../billingmanager.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QPair \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qpair.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QMap \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qmap.h \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QDateTime \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qdatetime.h \
+		../../appointmentpage.h \
+		../../appointmentmanager.h \
+		../../../6.9.2/macos/lib/QtWidgets.framework/Headers/QTableWidgetItem
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o receptionistpage.o ../../receptionistpage.cpp
 
 userclass.o: ../../userclass.cpp ../../userclass.h \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/QString \
-		../../../../Downloads/6.9.2/macos/lib/QtCore.framework/Headers/qstring.h
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/QString \
+		../../../6.9.2/macos/lib/QtCore.framework/Headers/qstring.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o userclass.o ../../userclass.cpp
 
 moc_adminpage.o: moc_adminpage.cpp 

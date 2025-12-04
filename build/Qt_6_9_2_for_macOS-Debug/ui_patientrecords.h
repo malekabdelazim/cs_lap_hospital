@@ -31,6 +31,8 @@ public:
     QLineEdit *lineEdit_search;
     QLabel *label_2;
     QPushButton *pushButton_edit;
+    QPushButton *pushButton_redo;
+    QPushButton *pushButton_2;
 
     void setupUi(QDialog *patientpage)
     {
@@ -39,7 +41,7 @@ public:
         patientpage->resize(426, 469);
         pushButton_back = new QPushButton(patientpage);
         pushButton_back->setObjectName("pushButton_back");
-        pushButton_back->setGeometry(QRect(210, 420, 71, 32));
+        pushButton_back->setGeometry(QRect(170, 420, 71, 32));
         tableWidget_patients = new QTableWidget(patientpage);
         tableWidget_patients->setObjectName("tableWidget_patients");
         tableWidget_patients->setGeometry(QRect(60, 140, 256, 192));
@@ -48,10 +50,10 @@ public:
         pushButton_search->setGeometry(QRect(210, 70, 71, 32));
         pushButton_delete = new QPushButton(patientpage);
         pushButton_delete->setObjectName("pushButton_delete");
-        pushButton_delete->setGeometry(QRect(100, 420, 71, 32));
+        pushButton_delete->setGeometry(QRect(70, 420, 71, 32));
         pushButton_add = new QPushButton(patientpage);
         pushButton_add->setObjectName("pushButton_add");
-        pushButton_add->setGeometry(QRect(100, 370, 71, 32));
+        pushButton_add->setGeometry(QRect(70, 370, 71, 32));
         lineEdit_search = new QLineEdit(patientpage);
         lineEdit_search->setObjectName("lineEdit_search");
         lineEdit_search->setGeometry(QRect(70, 70, 113, 21));
@@ -60,7 +62,13 @@ public:
         label_2->setGeometry(QRect(150, 10, 101, 16));
         pushButton_edit = new QPushButton(patientpage);
         pushButton_edit->setObjectName("pushButton_edit");
-        pushButton_edit->setGeometry(QRect(210, 370, 71, 32));
+        pushButton_edit->setGeometry(QRect(170, 370, 71, 32));
+        pushButton_redo = new QPushButton(patientpage);
+        pushButton_redo->setObjectName("pushButton_redo");
+        pushButton_redo->setGeometry(QRect(270, 370, 71, 29));
+        pushButton_2 = new QPushButton(patientpage);
+        pushButton_2->setObjectName("pushButton_2");
+        pushButton_2->setGeometry(QRect(270, 420, 71, 29));
 
         retranslateUi(patientpage);
 
@@ -76,6 +84,8 @@ public:
         pushButton_add->setText(QCoreApplication::translate("patientpage", "add", nullptr));
         label_2->setText(QCoreApplication::translate("patientpage", "Patient Records", nullptr));
         pushButton_edit->setText(QCoreApplication::translate("patientpage", "edit", nullptr));
+        pushButton_redo->setText(QCoreApplication::translate("patientpage", "redo", nullptr));
+        pushButton_2->setText(QCoreApplication::translate("patientpage", "undo", nullptr));
     } // retranslateUi
 
 };

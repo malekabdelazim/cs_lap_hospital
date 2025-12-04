@@ -4,6 +4,7 @@
 #include "patientrecords.h"
 #include "billingpage.h"
 #include "appointmentpage.h"
+#include "loginform.h"
 #include <QTableWidgetItem>
 #include <QMessageBox>
 #include <QHeaderView>
@@ -78,7 +79,10 @@ void AdminPage::on_pushButton_adu_clicked()
     QString password = ui->lineEdit_pass->text().trimmed();
     QString role = ui->comboBox_role->currentText();
     QString errorMsg;
-
+    if (username.contains(',') || password.contains(',')) {
+        ui->label_status->setText("Error: Username and password cannot contain commas (,).");
+        return;
+    }
     if (hs.addUser(username, password, role, errorMsg)) {
 
 
@@ -138,4 +142,10 @@ void AdminPage::on_pushButton_appointment_clicked()
     Appointmentpage *appPage = new Appointmentpage(this, "admin");
     appPage->show();
 }
+void AdminPage::on_pushButton_logout_clicked()
+{
+    this->hide();
+    LoginForm *login = new LoginForm();
+    login->show();
 
+}

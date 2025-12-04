@@ -10,10 +10,9 @@
 #include <QStandardPaths>
 
 QString getFilePath(const QString &fileName) {
-    // This finds the standard AppData folder for your OS
     QString path = QStandardPaths::writableLocation(QStandardPaths::AppDataLocation);
     QDir dir(path);
-    if (!dir.exists()) dir.mkpath("."); // Create folder if it doesn't exist
+    if (!dir.exists()) dir.mkpath(".");
     return dir.filePath(fileName);
 }
 HospitalSystem::HospitalSystem() {}

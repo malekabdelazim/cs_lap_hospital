@@ -38,10 +38,23 @@ template <> constexpr inline auto receptionistpage::qt_create_metaobjectdata<qt_
 {
     namespace QMC = QtMocConstants;
     QtMocHelpers::StringRefStorage qt_stringData {
-        "receptionistpage"
+        "receptionistpage",
+        "on_pushButton_precords_clicked",
+        "",
+        "on_pushButton_billing_clicked",
+        "on_pushButton_appointment_clicked",
+        "on_pushButton_logout_clicked"
     };
 
     QtMocHelpers::UintData qt_methods {
+        // Slot 'on_pushButton_precords_clicked'
+        QtMocHelpers::SlotData<void()>(1, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_pushButton_billing_clicked'
+        QtMocHelpers::SlotData<void()>(3, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_pushButton_appointment_clicked'
+        QtMocHelpers::SlotData<void()>(4, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_pushButton_logout_clicked'
+        QtMocHelpers::SlotData<void()>(5, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -63,9 +76,15 @@ Q_CONSTINIT const QMetaObject receptionistpage::staticMetaObject = { {
 void receptionistpage::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
 {
     auto *_t = static_cast<receptionistpage *>(_o);
-    (void)_t;
-    (void)_c;
-    (void)_id;
+    if (_c == QMetaObject::InvokeMetaMethod) {
+        switch (_id) {
+        case 0: _t->on_pushButton_precords_clicked(); break;
+        case 1: _t->on_pushButton_billing_clicked(); break;
+        case 2: _t->on_pushButton_appointment_clicked(); break;
+        case 3: _t->on_pushButton_logout_clicked(); break;
+        default: ;
+        }
+    }
     (void)_a;
 }
 
@@ -85,6 +104,18 @@ void *receptionistpage::qt_metacast(const char *_clname)
 int receptionistpage::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
 {
     _id = QDialog::qt_metacall(_c, _id, _a);
+    if (_id < 0)
+        return _id;
+    if (_c == QMetaObject::InvokeMetaMethod) {
+        if (_id < 4)
+            qt_static_metacall(this, _c, _id, _a);
+        _id -= 4;
+    }
+    if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
+        if (_id < 4)
+            *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
+        _id -= 4;
+    }
     return _id;
 }
 QT_WARNING_POP

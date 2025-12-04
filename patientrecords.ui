@@ -16,7 +16,7 @@
   <widget class="QPushButton" name="pushButton_back">
    <property name="geometry">
     <rect>
-     <x>210</x>
+     <x>170</x>
      <y>420</y>
      <width>71</width>
      <height>32</height>
@@ -52,7 +52,7 @@
   <widget class="QPushButton" name="pushButton_delete">
    <property name="geometry">
     <rect>
-     <x>100</x>
+     <x>70</x>
      <y>420</y>
      <width>71</width>
      <height>32</height>
@@ -65,7 +65,7 @@
   <widget class="QPushButton" name="pushButton_add">
    <property name="geometry">
     <rect>
-     <x>100</x>
+     <x>70</x>
      <y>370</y>
      <width>71</width>
      <height>32</height>
@@ -101,7 +101,7 @@
   <widget class="QPushButton" name="pushButton_edit">
    <property name="geometry">
     <rect>
-     <x>210</x>
+     <x>170</x>
      <y>370</y>
      <width>71</width>
      <height>32</height>
@@ -109,6 +109,32 @@
    </property>
    <property name="text">
     <string>edit</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_redo">
+   <property name="geometry">
+    <rect>
+     <x>270</x>
+     <y>370</y>
+     <width>71</width>
+     <height>29</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>redo</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_2">
+   <property name="geometry">
+    <rect>
+     <x>270</x>
+     <y>420</y>
+     <width>71</width>
+     <height>29</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>undo</string>
    </property>
   </widget>
  </widget>

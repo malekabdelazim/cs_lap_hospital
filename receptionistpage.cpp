@@ -40,3 +40,9 @@ void receptionistpage::on_pushButton_appointment_clicked()
     apptPage->show();
 }
 
+
+void receptionistpage::on_pushButton_logout_clicked()
+{
+
+}
+

@@ -30,9 +30,9 @@ private:
     Ui::billingpage *ui;
     QString userRole;
     BillingManager manager;
-    void loadHospitalStats();// The logic object
+    void loadHospitalStats();
 
-    void refreshTable(); // Helper to reload UI table
+    void refreshTable();
 };
 
 #endif // BILLINGPAGE_H

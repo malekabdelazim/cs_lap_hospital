@@ -2,7 +2,8 @@
 #define APPOINTMENTPAGE_H
 
 #include <QDialog>
-#include "appointmentmanager.h" // Include the manager
+#include "appointmentmanager.h"
+#include <QTableWidgetItem>
 
 namespace Ui {
 class Appointmentpage;
@@ -18,16 +19,20 @@ public:
 
 private slots:
     void on_pushButton_add_clicked();
-    void on_pushButton_delete_clicked(); // Optional
-    void on_pushButton_clear_clicked(); // Optional
+    void on_pushButton_delete_clicked();
+    void on_pushButton_clear_clicked();
     void on_pushButton_Back_clicked();
+
+    void on_pushButton_edit_clicked();
 
 private:
     Ui::Appointmentpage *ui;
-    AppointmentManager manager;    // The Logic Object
+    AppointmentManager manager;
     QString userRole;
 
-    void loadAppointments(); // Helper function
+    void loadAppointments();
+    void updateNoShowStats();
+    void on_tableWidget_appointments_itemClicked(QTableWidgetItem *item);
 };
 
 #endif // APPOINTMENTPAGE_H

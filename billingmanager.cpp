@@ -8,7 +8,7 @@ BillingManager::BillingManager()
     if (!dir.exists()) dir.mkpath(".");
 
     billingFilePath = dir.filePath("billing.txt");
-    patientsFilePath = dir.filePath("patients.txt");     // For reading stats
+    patientsFilePath = dir.filePath("patients.txt");
     appointmentsFilePath = dir.filePath("appointments.txt");
 }
 
@@ -31,7 +31,6 @@ void BillingManager::appendBillToFile(const Bill &bill)
     QFile file(billingFilePath);
     if (file.open(QIODevice::Append | QIODevice::Text)) {
         QTextStream out(&file);
-        // Format: ID,Name,Cost,Insurance,Total,Status
         out << bill.id << "," << bill.patientName << ","
             << bill.cost << "," << bill.insurance << ","
             << bill.total << "," << bill.status << "\n";
@@ -84,7 +83,6 @@ bool BillingManager::exportReportToCSV(const QString &filename)
 
 QPair<int, QString> BillingManager::getHospitalStats()
 {
-    // 1. Count Total Patients
     int patientCount = 0;
     QFile fileP(patientsFilePath);
     if (fileP.open(QIODevice::ReadOnly | QIODevice::Text)) {
@@ -95,7 +93,6 @@ QPair<int, QString> BillingManager::getHospitalStats()
         fileP.close();
     }
 
-    // 2. Find Most Visited Doctor
     QMap<QString, int> doctorCounts;
     QFile fileA(appointmentsFilePath);
     if (fileA.open(QIODevice::ReadOnly | QIODevice::Text)) {
@@ -103,7 +100,6 @@ QPair<int, QString> BillingManager::getHospitalStats()
         while (!in.atEnd()) {
             QString line = in.readLine();
             QStringList parts = line.split(",");
-            // Assuming Doctor Name is the 2nd item (Index 1) in appointments.txt
             if (parts.size() > 1) {
                 doctorCounts[parts[1]]++;
             }
@@ -113,7 +109,6 @@ QPair<int, QString> BillingManager::getHospitalStats()
 
     QString topDoc = "None";
     int maxVisits = 0;
-    // Iterate to find max
     QMap<QString, int>::const_iterator i = doctorCounts.constBegin();
     while (i != doctorCounts.constEnd()) {
         if (i.value() > maxVisits) {
@@ -123,13 +118,12 @@ QPair<int, QString> BillingManager::getHospitalStats()
         ++i;
     }
 
-    // Return the pair
     return qMakePair(patientCount, topDoc + " (" + QString::number(maxVisits) + ")");
 }
 int BillingManager::getTotalPatientCount()
 {
     int count = 0;
-    QFile file(patientsFilePath); // defined in constructor
+    QFile file(patientsFilePath);
     if (file.open(QIODevice::ReadOnly | QIODevice::Text)) {
         QTextStream in(&file);
         while (!in.atEnd()) {
@@ -143,28 +137,26 @@ int BillingManager::getTotalPatientCount()
 QList<QPair<QString, int>> BillingManager::getDoctorAppointmentCounts()
 {
     QMap<QString, int> counts;
-    QFile file(appointmentsFilePath); // defined in constructor
+    QFile file(appointmentsFilePath);
     if (file.open(QIODevice::ReadOnly | QIODevice::Text)) {
         QTextStream in(&file);
         while (!in.atEnd()) {
             QString line = in.readLine();
             QStringList parts = line.split(",");
             if (parts.size() > 1) {
-                QString docName = parts[1].trimmed(); // Assuming Doc Name is index 1
+                QString docName = parts[1].trimmed();
                 counts[docName]++;
             }
         }
         file.close();
     }
 
-    // Convert Map to List for Sorting
     QList<QPair<QString, int>> sortedList;
     QMap<QString, int>::iterator i;
     for (i = counts.begin(); i != counts.end(); ++i) {
         sortedList.append(qMakePair(i.key(), i.value()));
     }
 
-    // Sort Descending (Highest Count First)
     std::sort(sortedList.begin(), sortedList.end(), [](const QPair<QString, int> &a, const QPair<QString, int> &b) {
         return a.second > b.second;
     });

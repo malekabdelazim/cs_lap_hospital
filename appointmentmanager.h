@@ -22,10 +22,10 @@ class AppointmentManager
 public:
     AppointmentManager();
 
-    // Core Functions
     QList<Appointment> getAllAppointments();
     bool addAppointment(const Appointment &appt);
     bool deleteAppointment(const QString &targetId);
+    bool updateAppointment(const Appointment &updatedAppt);
 
 private:
     QString filePath;

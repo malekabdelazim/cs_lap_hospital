@@ -1,7 +1,7 @@
 #include "billingpage.h"
 #include "ui_billingpage.h"
 #include <QMessageBox>
-#include <QHeaderView> // Required for column stretching
+#include <QHeaderView>
 #include <QPainter>
 #include <QChart>
 #include <QBarCategoryAxis>
@@ -10,7 +10,6 @@
 #include <QBarSet>
 #include <QBarSeries>
 #include <QVBoxLayout>
-// Add this line so you don't have to type QtCharts::QChart every time
 
 billingpage::billingpage(QDialog *parent, const QString &role)
     : QDialog(parent)
@@ -20,7 +19,6 @@ billingpage::billingpage(QDialog *parent, const QString &role)
     ui->setupUi(this);
     setWindowFlags(Qt::Window);
 
-    // --- 1. SETUP TABLE (5 Columns now) ---
     ui->tableWidget_billing->setColumnCount(5);
     ui->tableWidget_billing->setHorizontalHeaderLabels({
         "Patient Name",
@@ -30,17 +28,14 @@ billingpage::billingpage(QDialog *parent, const QString &role)
         "Status"
     });
 
-    // Stretch columns to fill the window
     ui->tableWidget_billing->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 
-    // --- 2. LOAD DATA ---
     refreshTable();
     on_pushButton_refreshStats_clicked();
     ui->tableWidget_stats->setColumnCount(2);
     ui->tableWidget_stats->setHorizontalHeaderLabels({"Doctor Name", "Appointments"});
     ui->tableWidget_stats->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 
-    // Load Charts and Tables
     loadHospitalStats();
 }
 
@@ -51,7 +46,7 @@ billingpage::~billingpage()
 
 void billingpage::refreshTable()
 {
-    ui->tableWidget_billing->setRowCount(0); // Clear previous rows
+    ui->tableWidget_billing->setRowCount(0);
 
     QList<Bill> bills = manager.getAllBills();
 
@@ -59,7 +54,6 @@ void billingpage::refreshTable()
         int row = ui->tableWidget_billing->rowCount();
         ui->tableWidget_billing->insertRow(row);
 
-        // Note: We skip 'b.id' and start directly with Patient Name
         ui->tableWidget_billing->setItem(row, 0, new QTableWidgetItem(b.patientName));
         ui->tableWidget_billing->setItem(row, 1, new QTableWidgetItem(QString::number(b.cost)));
         ui->tableWidget_billing->setItem(row, 2, new QTableWidgetItem(QString::number(b.insurance)));
@@ -76,7 +70,10 @@ void billingpage::on_pushButton_generateBill_clicked()
     }
 
     QString patient = ui->lineEdit_PatientName->text();
-    // Use toDouble() safely (returns 0.0 if empty)
+    if (patient.contains(',')) {
+        QMessageBox::warning(this,"Error", "Fields cannot contain commas (,).");
+        return;
+    }
     double cost = ui->lineEdit_Cost->text().toDouble();
     double insurance = ui->lineEdit_Insurance->text().toDouble();
 
@@ -85,14 +82,11 @@ void billingpage::on_pushButton_generateBill_clicked()
         return;
     }
 
-    // Call Manager
     manager.createBill(patient, cost, insurance);
 
-    // Refresh UI
     refreshTable();
     QMessageBox::information(this, "Success", "Bill generated.");
 
-    // Clear inputs
     ui->lineEdit_PatientName->clear();
     ui->lineEdit_Cost->clear();
     ui->lineEdit_Insurance->clear();
@@ -102,13 +96,11 @@ void billingpage::on_pushButton_export_clicked()
 {
     QString filename = "billing_report.csv";
 
-    // We handle the export logic here to ensure it matches the Table (No ID)
     QList<Bill> bills = manager.getAllBills();
     QFile file(filename);
     if (file.open(QIODevice::WriteOnly | QIODevice::Text)) {
         QTextStream out(&file);
 
-        // CSV Header (No ID)
         out << "Patient Name,Cost,Insurance,Total,Status\n";
 
         for (const Bill &b : bills) {
@@ -132,11 +124,9 @@ void billingpage::on_pushButton_refreshStats_clicked()
 
 void billingpage::loadHospitalStats()
 {
-    // --- PART 1: LOAD DATA ---
     int totalPatients = manager.getTotalPatientCount();
     QList<QPair<QString, int>> doctorData = manager.getDoctorAppointmentCounts();
 
-    // --- PART 2: UPDATE LABELS ---
     if (ui->label_stat_totalPatients)
         ui->label_stat_totalPatients->setText("Total Patients: " + QString::number(totalPatients));
 
@@ -144,7 +134,6 @@ void billingpage::loadHospitalStats()
         ui->label_stat_topDoctor->setText("Top Doctor: " + doctorData.first().first);
     }
 
-    // --- PART 3: UPDATE TABLE ---
     if (ui->tableWidget_stats) {
         ui->tableWidget_stats->setRowCount(0);
         for(const auto &pair : doctorData) {
@@ -155,20 +144,16 @@ void billingpage::loadHospitalStats()
         }
     }
 
-    // --- PART 4: DRAW CHART (FIXED) ---
 
-    // Safety Check: Does the layout exist?
     if (!ui->chartContainer) return;
 
-    // 1. Clear previous chart from the layout
-    // Since chartContainer IS the layout, we use it directly.
+
     QLayoutItem* item;
     while ((item = ui->chartContainer->takeAt(0)) != nullptr) {
         delete item->widget();
         delete item;
     }
 
-    // 2. Create New Chart Data
     QBarSet *set0 = new QBarSet("Appointments");
     QStringList categories;
 
@@ -201,7 +186,6 @@ void billingpage::loadHospitalStats()
     QChartView *chartView = new QChartView(chart);
     chartView->setRenderHint(QPainter::Antialiasing);
 
-    // 3. Add the new chart directly to your layout
     ui->chartContainer->addWidget(chartView);
 }
 
@@ -220,11 +204,9 @@ void billingpage::on_pushButton_exportStats_clicked()
     if (file.open(QIODevice::WriteOnly | QIODevice::Text)) {
         QTextStream out(&file);
 
-        // Header
         out << "HOSPITAL STATISTICS REPORT\n";
         out << "Total Patients:," << manager.getTotalPatientCount() << "\n\n";
 
-        // Data
         out << "DOCTOR RANKINGS\n";
         out << "Rank,Doctor Name,Appointments\n";
 
