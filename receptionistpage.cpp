@@ -3,7 +3,7 @@
 #include "patientrecords.h"
 #include "billingpage.h"
 #include "appointmentpage.h"
-
+#include "loginform.h"
 receptionistpage::receptionistpage(QWidget *parent)
     : QDialog(parent)
     , ui(new Ui::receptionistpage)
@@ -38,5 +38,13 @@ void receptionistpage::on_pushButton_appointment_clicked()
     this->hide();
     Appointmentpage *apptPage = new Appointmentpage(this, "receptionist");
     apptPage->show();
+}
+
+
+void receptionistpage::on_pushButton_logout_clicked()
+{
+    this->hide();
+    LoginForm *login = new LoginForm(nullptr);
+    login->show();
 }
 

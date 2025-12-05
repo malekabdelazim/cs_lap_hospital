@@ -33,6 +33,8 @@ private slots:
 
     void on_pushButton_appointment_clicked();
 
+    void on_pushButton_logout_clicked();
+
 private:
     Ui::AdminPage *ui;
 

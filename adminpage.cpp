@@ -7,6 +7,7 @@
 #include <QTableWidgetItem>
 #include <QMessageBox>
 #include <QHeaderView>
+#include "loginform.h"
 
 
 extern HospitalSystem hs;
@@ -137,5 +138,14 @@ void AdminPage::on_pushButton_appointment_clicked()
 { this->hide();
     Appointmentpage *appPage = new Appointmentpage(this, "admin");
     appPage->show();
+}
+
+
+void AdminPage::on_pushButton_logout_clicked()
+{
+    this->hide();
+    LoginForm *login = new LoginForm();
+    login->show();
+
 }
 

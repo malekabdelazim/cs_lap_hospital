@@ -137,6 +137,11 @@
      <height>91</height>
     </rect>
    </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: #C8EFF0;
+color: black; 
+</string>
+   </property>
    <property name="text">
     <string>Patient Records</string>
    </property>

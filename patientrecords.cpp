@@ -9,23 +9,26 @@ patientrecords::patientrecords(QWidget *parent, const QString &role)
     : QWidget(parent)
     , userRole(role)
 {
-    // Force window mode if it has a parent (Dashboard)
     setWindowFlags(Qt::Window);
 
-    // Setup UI Elements (Manual setup since you are not using ui_patientrecords.h for everything)
+    // Table
     tableWidget_patients = new QTableWidget(this);
     tableWidget_patients->setColumnCount(5);
     tableWidget_patients->setHorizontalHeaderLabels({"ID", "Name", "Age", "Doctor", "History"});
     tableWidget_patients->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 
+    // Search
     lineEdit_search = new QLineEdit(this);
     lineEdit_search->setPlaceholderText("Search by Name or ID...");
 
+    // Buttons
     QPushButton *btnSearch = new QPushButton("Search", this);
     QPushButton *btnAdd = new QPushButton("Add Patient", this);
     QPushButton *btnEdit = new QPushButton("Edit Selected", this);
     QPushButton *btnDelete = new QPushButton("Delete Selected", this);
     QPushButton *btnBack = new QPushButton("Back", this);
+    QPushButton *btnUndo = new QPushButton("Undo", this);
+    QPushButton *btnRedo = new QPushButton("Redo", this);
 
     // Layouts
     QHBoxLayout *topLayout = new QHBoxLayout;
@@ -37,20 +40,23 @@ patientrecords::patientrecords(QWidget *parent, const QString &role)
     bottomLayout->addWidget(btnEdit);
     bottomLayout->addWidget(btnDelete);
     bottomLayout->addWidget(btnBack);
+    bottomLayout->addWidget(btnUndo);
+    bottomLayout->addWidget(btnRedo);
 
     QVBoxLayout *mainLayout = new QVBoxLayout(this);
     mainLayout->addLayout(topLayout);
     mainLayout->addWidget(tableWidget_patients);
     mainLayout->addLayout(bottomLayout);
 
-    // Connect Signals
+    // Connections
     connect(btnSearch, &QPushButton::clicked, this, &patientrecords::on_pushButton_search_clicked);
     connect(btnAdd, &QPushButton::clicked, this, &patientrecords::on_pushButton_add_clicked);
     connect(btnEdit, &QPushButton::clicked, this, &patientrecords::on_pushButton_edit_clicked);
     connect(btnDelete, &QPushButton::clicked, this, &patientrecords::on_pushButton_delete_clicked);
     connect(btnBack, &QPushButton::clicked, this, &patientrecords::on_pushButton_back_clicked);
+    connect(btnUndo, &QPushButton::clicked, this, &patientrecords::on_pushButton_undo_clicked);
+    connect(btnRedo, &QPushButton::clicked, this, &patientrecords::on_pushButton_redo_clicked);
 
-    // Initial Load
     loadPatients();
 }
 
@@ -60,10 +66,10 @@ void patientrecords::loadPatients()
 {
     tableWidget_patients->setRowCount(0);
 
-    // FETCH DATA FROM MANAGER
     QList<Patient> patients = manager.getAllPatients();
 
-    for(const Patient &p : patients) {
+    for (int i = 0; i < patients.size(); ++i) {
+        Patient p = patients.at(i);
         int row = tableWidget_patients->rowCount();
         tableWidget_patients->insertRow(row);
         tableWidget_patients->setItem(row, 0, new QTableWidgetItem(p.id));
@@ -73,6 +79,9 @@ void patientrecords::loadPatients()
         tableWidget_patients->setItem(row, 4, new QTableWidgetItem(p.history));
     }
 }
+
+
+
 
 void patientrecords::on_pushButton_add_clicked()
 {
@@ -94,9 +103,8 @@ void patientrecords::on_pushButton_add_clicked()
 
     Patient p = {id, name, age, doctor, history};
 
-    // CALL MANAGER
     if(manager.addPatient(p)) {
-        loadPatients(); // Refresh Table
+        loadPatients();
         QMessageBox::information(this, "Success", "Patient added.");
     } else {
         QMessageBox::critical(this, "Error", "Could not save patient.");
@@ -118,7 +126,6 @@ void patientrecords::on_pushButton_delete_clicked()
 
     QString id = tableWidget_patients->item(row, 0)->text();
 
-    // CALL MANAGER
     if(manager.deletePatient(id)) {
         loadPatients();
         QMessageBox::information(this, "Success", "Patient deleted.");
@@ -135,7 +142,6 @@ void patientrecords::on_pushButton_edit_clicked()
     int row = tableWidget_patients->currentRow();
     if(row < 0) return;
 
-    // Pre-fill data from selection
     QString oldId = tableWidget_patients->item(row, 0)->text();
     QString oldName = tableWidget_patients->item(row, 1)->text();
     QString oldHistory = tableWidget_patients->item(row, 4)->text();
@@ -144,7 +150,6 @@ void patientrecords::on_pushButton_edit_clicked()
     QString newHistory = QInputDialog::getText(this, "Edit", "Update Medical History:", QLineEdit::Normal, oldHistory, &ok);
 
     if(ok) {
-        // Construct updated patient (keeping other fields same for now)
         Patient p;
         p.id = oldId;
         p.name = oldName;
@@ -152,7 +157,6 @@ void patientrecords::on_pushButton_edit_clicked()
         p.doctor = tableWidget_patients->item(row, 3)->text();
         p.history = newHistory;
 
-        // CALL MANAGER
         manager.updatePatient(p);
         loadPatients();
     }
@@ -162,9 +166,8 @@ void patientrecords::on_pushButton_search_clicked()
 {
     QString query = lineEdit_search->text().toLower();
 
-    for(int i=0; i < tableWidget_patients->rowCount(); ++i) {
+    for(int i = 0; i < tableWidget_patients->rowCount(); ++i) {
         bool match = false;
-        // Check ID (col 0) and Name (col 1)
         if(tableWidget_patients->item(i, 0)->text().toLower().contains(query) ||
             tableWidget_patients->item(i, 1)->text().toLower().contains(query)) {
             match = true;
@@ -179,4 +182,16 @@ void patientrecords::on_pushButton_back_clicked()
     if(this->parentWidget()) {
         this->parentWidget()->show();
     }
+}
+
+void patientrecords::on_pushButton_undo_clicked()
+{
+    if(manager.undo())
+        loadPatients();
+}
+
+void patientrecords::on_pushButton_redo_clicked()
+{
+    if(manager.redo())
+        loadPatients();
 }
